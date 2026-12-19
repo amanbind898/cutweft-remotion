@@ -1,0 +1,12 @@
+---
+name: cutweft-frame-qa
+description: Check visual and audio cue timing in a Remotion composition using decoded frames and exact frame indices.
+---
+
+# Frame review before export
+
+1. Confirm the composition ID, frame rate and intended duration with npm run compositions. Use zero-based frame numbers.
+2. Identify one frame on each side of a cue, plus a held frame. For the card demo, check 50/51 (change of headline), 108 (held fan), 167/168 (return begins), and 239 (last visible frame).
+3. Capture the held frame with npm run proof:card. For other frames use npx remotion still src/index.ts CardStackToFan out/check.png --frame=51 --scale=0.5. Look at the resulting still at 390 pixels wide for clipping, readability and accidental overlap.
+4. If the composition uses audio, compare the cue's audible onset with the decoded frame, leaving headroom. An audio layer's start does not guarantee its waveform starts immediately.
+5. Render using the native CLI only after the stills show the intended transitions.

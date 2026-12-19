@@ -1,0 +1,11 @@
+node_modules/
+out/
+.remotion/
+.cache/
+coverage/
+.env*
+*.log
+*.local
+*.mp4
+*.mkv
+*.zip

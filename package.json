@@ -1,0 +1,29 @@
+{
+  "name": "cutweft-remotion",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Native Remotion demos, reusable motion-design skills, and a curated video-tool guide",
+  "license": "MIT",
+  "type": "module",
+  "engines": {"node": ">=22.14"},
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "compositions": "remotion compositions src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "render:card": "remotion render src/index.ts CardStackToFan out/CardStackToFan.mp4",
+    "render:compact": "remotion render src/index.ts CardStackToFan out/CardStackToFan-compact.mp4 --props=./presets/compact.json",
+    "proof:card": "remotion still src/index.ts CardStackToFan out/card-proof.png --frame=108 --scale=0.5"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.2.5",
+    "@remotion/cli": "4.0.536",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.536"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.7",
+    "typescript": "5.5.4"
+  }
+}
