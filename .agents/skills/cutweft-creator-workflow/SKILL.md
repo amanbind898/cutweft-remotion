@@ -1,0 +1,14 @@
+---
+name: cutweft-creator-workflow
+description: Guide a creator from a choice of Cutweft styles or a reference through research, script approval, a native Remotion test and a full local render.
+---
+
+# Creator Workflow
+
+1. **Offer choices, then wait.** Ask for goal, viewer, format and target length. Give two or three grounded options with a recommendation and a reason for this brief. In this repo, Editorial and Compact are actual card presets, not broad video templates. Explain their tradeoff (wider/deep teal versus tighter/indigo). Also ask: “Have a style in mind? Share a reference link or clip.” Do not assume the example format or style fits.
+2. **Break down a supplied reference.** If accessible, note time ranges for hook, contrast, explanation, demonstration and payoff. Identify text entrance/exit, legibility, type hierarchy, palette, camera motion and holds. Separate observations from guesses and show the creator the adapted direction. Reuse structure and principles, not the source script, footage, music, branding or other uncleared assets. If footage is inaccessible, ask for a permitted clip or stills; do not claim a frame review you did not do.
+3. **Research and write, then stop.** Save the brief and decisions in `brief.md`, claims with source URLs and uncertainties in `research.md`, and a scene-by-scene `script.md`. Each scene needs its time window, visible action, on-screen copy, asset or capture source and sound cue. Give every narration sentence its own voice clip number and pause/hold cue. Show the script to the creator. A decision on the style, silence or a request for changes is not approval. Do not edit the project or generate paid narration before the creator explicitly approves the script.
+4. **Edit a test only.** After script approval, choose the riskiest ten seconds; create the editable Remotion scene in that range. Open it in Remotion Studio, capture proof frames, and use [Frame QA](../cutweft-frame-qa/SKILL.md). For card scenes use [Card Motion](../cutweft-card-motion/SKILL.md). Check readability at phone width, margins, transitions and cue timing. Render just those frames as a proof, and ask the creator to approve it. For an example shorter than ten seconds, test its entire length without padding it.
+5. **Render locally only after preview approval.** Show the exact proof to the creator and wait for explicit approval. If the brief/research/script changes, renew script approval and make a new proof. If the test scene changes, record and approve the new proof before proceeding. Extend the edit and render locally with native Remotion. Verify the result with Frame QA. This workflow never publishes.
+
+The optional [workflow commands](../../../docs/creator-workflow.md) record local review checkpoints. Only the creator can authorize an approval; the commands cannot tell who typed it, and do not prevent someone from invoking Remotion directly.

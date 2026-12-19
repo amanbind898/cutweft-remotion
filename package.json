@@ -7,6 +7,8 @@
   "type": "module",
   "engines": {"node": ">=22.14"},
   "scripts": {
+    "workflow": "node scripts/creator-workflow.mjs",
+    "test:workflow": "node --test scripts/creator-workflow.test.mjs",
     "dev": "remotion studio src/index.ts",
     "compositions": "remotion compositions src/index.ts",
     "typecheck": "tsc --noEmit",

@@ -23,6 +23,10 @@ npm run render:compact
 
 Still and MP4 outputs go to the ignored local out/ directory. No optional tool is needed to run the examples.
 
+## Create your own video
+
+Start with [Creator Workflow](docs/creator-workflow.md): choose a style or share a reference, review the script, then approve a short Remotion test before a full local render.
+
 ## Make it yours
 
 1. Change the headlines, labels, accent and spread in [the editorial preset](presets/editorial.json), or use [the compact preset](presets/compact.json) as a starting point.
