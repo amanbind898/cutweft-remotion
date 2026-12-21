@@ -2,6 +2,10 @@
 
 A starter kit for making motion graphics in **Remotion**: runnable examples, reusable style skills, and a guide to tools for preparing visuals, timing, and audio. Cutweft is the repository name, not a separate editor.
 
+## From Studio to full frame
+
+The [10-second Studio handoff](docs/studio-handoff.md) starts with the actual Remotion interface and match-cuts to an editable card animation. Run `npm run render:handoff` for the MP4, or open **StudioHandoff** in Remotion Studio.
+
 ## Try the card example
 
 Requires Node.js 22.14+ and npm.

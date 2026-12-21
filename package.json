@@ -13,6 +13,8 @@
     "compositions": "remotion compositions src/index.ts",
     "typecheck": "tsc --noEmit",
     "render:card": "remotion render src/index.ts CardStackToFan out/CardStackToFan.mp4",
+    "review:handoff": "node scripts/review-showcase.mjs",
+    "render:handoff": "remotion render src/index.ts StudioHandoff out/StudioHandoff.mp4",
     "render:compact": "remotion render src/index.ts CardStackToFan out/CardStackToFan-compact.mp4 --props=./presets/compact.json",
     "proof:card": "remotion still src/index.ts CardStackToFan out/card-proof.png --frame=108 --scale=0.5"
   },

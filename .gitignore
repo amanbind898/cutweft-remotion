@@ -9,3 +9,6 @@ coverage/
 *.mp4
 *.mkv
 *.zip
+
+# The original capture required by the runnable StudioHandoff example.
+!/public/showcase/studio-card-fan.mp4
