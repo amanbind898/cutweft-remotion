@@ -1,0 +1,19 @@
+{
+  "fps": 30,
+  "durationInFrames": 1050,
+  "cues": [
+    {"frame": 18, "sound": "click"},
+    {"frame": 109, "sound": "brush"},
+    {"frame": 128, "sound": "tap"},
+    {"frame": 240, "sound": "click"},
+    {"frame": 282, "sound": "tap"},
+    {"frame": 369, "sound": "brush"},
+    {"frame": 458, "sound": "click"},
+    {"frame": 545, "sound": "brush"},
+    {"frame": 639, "sound": "tap"},
+    {"frame": 731, "sound": "click"},
+    {"frame": 823, "sound": "brush"},
+    {"frame": 922, "sound": "tap"},
+    {"frame": 960, "sound": "tap"}
+  ]
+}

@@ -12,3 +12,6 @@ coverage/
 
 # The original capture required by the runnable StudioHandoff example.
 !/public/showcase/studio-card-fan.mp4
+
+# Small showcase preview linked in the README; masters still go to out/.
+!/docs/media/showcase-preview.mp4

@@ -1,9 +1,14 @@
-import {Composition} from 'remotion';
+import {Composition, Folder} from 'remotion';
 import editorial from '../presets/editorial.json';
 import compact from '../presets/compact.json';
 import handoff from '../presets/studio-handoff.json';
 import {StudioHandoff, HANDOFF_FPS, HANDOFF_FRAMES} from './StudioHandoff';
 import {CardStackToFan, CARD_FRAMES, CARD_FPS} from './CardStackToFan';
+import {CutweftShowcase, SHOWCASE_FRAMES, SHOWCASE_FPS} from './CutweftShowcase';
+import {
+  EffectDemo, EffectsGallery, EFFECT_DEMOS, EFFECT_FPS, EFFECT_DEMO_FRAMES,
+  EFFECT_GALLERY_FRAMES, effectDemoDefaults, effectGalleryDefaults,
+} from './EffectsGallery';
 
 export const Root = () => (
   <>
@@ -13,5 +18,16 @@ export const Root = () => (
       durationInFrames={CARD_FRAMES} fps={CARD_FPS} width={1920} height={1080} />
     <Composition id="StudioHandoff" component={StudioHandoff} defaultProps={handoff}
       durationInFrames={HANDOFF_FRAMES} fps={HANDOFF_FPS} width={1920} height={1080} />
+    <Composition id="CutweftShowcase" component={CutweftShowcase}
+      durationInFrames={SHOWCASE_FRAMES} fps={SHOWCASE_FPS} width={1920} height={1080} />
+    <Composition id="EffectsGallery" component={EffectsGallery} defaultProps={effectGalleryDefaults}
+      durationInFrames={EFFECT_GALLERY_FRAMES} fps={EFFECT_FPS} width={1920} height={1080} />
+    <Folder name="Effects">
+      {EFFECT_DEMOS.map(({id,compositionId}) => (
+        <Composition key={id} id={compositionId} component={EffectDemo}
+          defaultProps={{...effectDemoDefaults,effect:id}}
+          durationInFrames={EFFECT_DEMO_FRAMES} fps={EFFECT_FPS} width={1920} height={1080} />
+      ))}
+    </Folder>
   </>
 );

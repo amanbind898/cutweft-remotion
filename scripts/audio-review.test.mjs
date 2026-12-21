@@ -1,0 +1,34 @@
+import {fileURLToPath} from 'node:url';
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {spawnSync} from 'node:child_process';
+import {mkdtempSync,rmSync,readFileSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+const cli=new URL('./audio-review.mjs',import.meta.url);
+const ff=process.env.FFMPEG||'ffmpeg', probe=process.env.FFPROBE||'ffprobe';
+const present=[ff,probe].every(cmd=>spawnSync(cmd,['-version']).status===0);
+const run=(cmd,args,expected=0)=>{
+  const r=spawnSync(cmd,args,{encoding:'utf8'});
+  assert.equal(r.status,expected,r.stderr);
+  return r.stdout;
+};
+test('match two tracks on unchanged picture, isolate stems, and preserve originals',{skip:!present},t=>{
+  const dir=mkdtempSync(join(tmpdir(),'cutweft-audio-test-'));
+  t.after(()=>rmSync(dir,{recursive:true,force:true}));
+  const p=join(dir,'picture with spaces.mkv'), a=join(dir,'a.wav'), b=join(dir,'b.wav');
+  run(ff,['-v','error','-f','lavfi','-i','color=black:s=64x64:d=3','-c:v','ffv1',p]);
+  for(const [output,gain] of [[a,1],[b,0.25]])run(ff,['-v','error','-f','lavfi','-i','sine=f=440:d=3','-af','volume='+gain,output]);
+  const call=(args,exit=0)=>run(process.execPath,[fileURLToPath(cli),...args],exit);
+  const out=join(dir,'review.mkv'), stems=join(dir,'stems.mkv'), original=readFileSync(a);
+  const report=JSON.parse(call(['ab',p,a,b,out]));
+  assert.ok(Math.abs(Number(report.tracks[0].integratedLufs)-Number(report.tracks[1].integratedLufs))<0.2);
+  assert.equal(report.tracks[0].title,'Mix A');
+  assert.equal(JSON.parse(call(['check',out])).length,2);
+  assert.equal(JSON.parse(call(['stems',p,a,b,stems])).tracks[0].title,'SFX only');
+  call(['ab',p,a,b,out],1);
+  call(['check',p],1);
+  assert.deepEqual(readFileSync(a),original);
+  const picture=(path)=>run(ff,['-v','error','-i',path,'-map','0:v','-f','framemd5','-']);
+  assert.equal(picture(p),picture(out));
+});

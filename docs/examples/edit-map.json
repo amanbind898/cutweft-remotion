@@ -1,0 +1,7 @@
+{
+  "fps": 30,
+  "durationFrames": 300,
+  "shots": [{"label":"Stack","start":0,"end":90},{"label":"Fan reveal","start":90,"end":300}],
+  "narration": [{"label":"Opening","text":"First, watch the stack.","start":0,"end":75},{"label":"Reveal","text":"Now the cards fan out.","start":100,"end":185}],
+  "sfx": [{"label":"Card sweep","start":90,"end":130}]
+}

@@ -2,9 +2,29 @@
 
 A starter kit for making motion graphics in **Remotion**: runnable examples, reusable style skills, and a guide to tools for preparing visuals, timing, and audio. Cutweft is the repository name, not a separate editor.
 
-## From Studio to full frame
+## Watch the cut, then change it
 
-The [10-second Studio handoff](docs/studio-handoff.md) starts with the actual Remotion interface and match-cuts to an editable card animation. Run `npm run render:handoff` for the MP4, or open **StudioHandoff** in Remotion Studio.
+[![Cutweft showcase: eight editable effects](docs/media/showcase-poster.jpg)](docs/media/showcase-preview.mp4)
+
+[Watch the 35-second preview](docs/media/showcase-preview.mp4).
+
+**CutweftShowcase** is a 35-second editable reel: real Studio footage, a match cut into the native card animation, then eight original effect studies. Open it in Remotion Studio or render it:
+
+~~~sh
+npm ci
+npm run dev
+npm run render:showcase
+npm run score:showcase
+~~~
+
+The final command is optional. It uses local FFmpeg to add original frame-timed SFX, with no music or narration. [Showcase edit notes and source](docs/showcase-reel.md).
+
+| Part of the kit | What you can run |
+| --- | --- |
+| [Effects Gallery](docs/effects-gallery.md) | See all eight effects together or open one under **Effects** in Studio. Change the palette and labels through props. |
+| [Studio handoff](docs/studio-handoff.md) | Rebuild the real UI-to-animation match cut; inspect the exact transfer frames with the existing phone-size QA command. |
+| [Audio review](docs/audio-review.md) | Compare music against the same cut and check the decoded audio levels with local FFmpeg. |
+| [Editing review](docs/edit-review.md) | Use timed edit plans, reading windows, stills, and motion/pace review. |
 
 ## Try the card example
 
@@ -25,7 +45,7 @@ npm run render:card
 npm run render:compact
 ~~~
 
-Still and MP4 outputs go to the ignored local out/ directory. No optional tool is needed to run the examples.
+Still and MP4 outputs go to the ignored local out/ directory. No optional tool is needed to render the native Remotion examples. Audio and edit utilities list their own requirements.
 
 ## Create your own video
 

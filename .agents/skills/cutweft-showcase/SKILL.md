@@ -12,3 +12,5 @@ description: Turn real product or Remotion Studio footage into a short, editable
 5. Before making a longer edit, review the 10-second proof muted at phone width. Scrub across the transition one frame at a time and look for mismatched corners, text double-images, black edges, or a cursor covering the subject. Use the existing Frame QA skill for final checks.
 
 See [the runnable Studio handoff](../../../docs/studio-handoff.md) for a worked example. Cutweft stays native Remotion.
+
+For a longer reel, use [the effects gallery](../../../docs/effects-gallery.md) to test a single motion at a time. Keep a [frame-based edit map](../../../docs/edit-review.md) for shots and reading windows. Use [audio review](../../../docs/audio-review.md) to check sounds at matched loudness and isolate the stems; the picture stays the same during A/B. Treat motion-pace flags as review prompts, not cuts to automate.
