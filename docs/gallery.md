@@ -12,3 +12,11 @@ Open the local browser gallery using `npm run gallery` after `npm ci` (defaults 
 Run `npm run typecheck`, `npm run test:shots`, `npm run test:workflow`, `npm run test:production`, and `npm run build:gallery`. Use `npm run proof:catalog` for full screenshot QA after shared demo changes. GitHub CI samples native compositions on pull requests and feature pushes.
 
 Keep the existing composition IDs compatible when updating artwork. After a successful full proof audit run `python scripts/refresh-gallery.py` (Pillow required) to copy all actual posters and regenerate the category sheets. If a failed shot is repaired, run `npm run proof:catalog -- <failed IDs>` then `python scripts/refresh-gallery.py --include-retry`; this requires exact matching passed retry IDs. The static build validates a poster for each catalog ID.
+
+## Public MP4 showcase
+
+`npm run render:previews` renders each current native shot at 960×540, 30 fps, H.264/yuv420p, no sound. Render a subset with `npm run render:previews -- TypeRegister ScTypeAndFilter`, or a shard with `npm run render:previews -- --shard 1/8`. FFprobe must be on PATH (or set FFPROBE). Each video must match its exact catalog duration and a 6 MiB per-clip budget; a checksum record ties it to the rendered file. No copied upstream preview media is used. Generated clips stay out of Git.
+
+The local static build includes whichever verified previews are available. `npm run build:gallery -- --require-previews` refuses to publish with any missing clip and enforces 800 MiB site size. The grid plays only visible videos; pause previews globally, use reduced-motion or data-saver preferences, or choose an editable live Remotion playback in the inspector.
+
+For the public repository, enable **Settings → Pages → Source: GitHub Actions**. The Publish motion showcase workflow runs on main, renders eight independent shards on standard GitHub-hosted runners, verifies all previews, assembles the site artifact, and deploys through GitHub Pages. On a pull request, CI renders only two sample previews. No API keys or paid server are needed. Pages limits and bandwidth still apply: https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits .

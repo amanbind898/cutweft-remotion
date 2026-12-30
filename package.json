@@ -27,10 +27,11 @@
     "render:compact": "remotion render src/index.ts CardStackToFan out/CardStackToFan-compact.mp4 --props=./presets/compact.json",
     "proof:card": "remotion still src/index.ts CardStackToFan out/card-proof.png --frame=108 --scale=0.5",
     "shots": "node scripts/shots.mjs",
-    "test:shots": "node --test scripts/shots.test.mjs scripts/gallery.test.mjs",
+    "test:shots": "node --test scripts/shots.test.mjs scripts/gallery.test.mjs scripts/previews.test.mjs",
     "proof:catalog": "node scripts/catalog-proofs.mjs",
     "gallery": "node scripts/gallery.mjs --serve",
-    "build:gallery": "node scripts/gallery.mjs"
+    "build:gallery": "node scripts/gallery.mjs",
+    "render:previews": "node scripts/render-previews.mjs"
   },
   "dependencies": {
     "@fontsource-variable/inter": "5.2.5",

@@ -41,5 +41,9 @@ jobs:
           npm run test:production
       - name: Build static gallery
         run: npm run build:gallery
+      - name: Sample MP4 preview and verify static site
+        run: |
+          npm run render:previews -- TypeRegister ScTypeAndFilter
+          npm run build:gallery
       - name: Sample native render proofs
         run: npm run proof:catalog -- TypeRegister ScTypeAndFilter ScPageWaterfallWall ScBrandInkOpen ScLetterspaceMaterialize

@@ -12,6 +12,33 @@ const title = (id:string) => id.replace(/^Sc(?=[A-Z])/,'').replace(/([a-z0-9])([
 const label = (c:string) => c === 'all' ? 'All shots' : c === 'ui' ? 'UI' : c === 'ui-entrance' ? 'UI entrance' : c.replace(/-/g,' ').replace(/^./,x=>x.toUpperCase());
 const time = (frames:number) => (frames/30).toFixed(1)+'s';
 const poster = (id:string) => './posters/'+id+'.jpg';
+type PreviewRecord={url:string;bytes:number;frames:number};
+type PreviewManifest=Record<string,PreviewRecord>;
+function MotionThumb({row,motion,enabled}:{row:CatalogRow;motion?:PreviewRecord;enabled:boolean}){
+  const video=useRef<HTMLVideoElement>(null);
+  const [loaded,setLoaded]=useState(false);
+  const [failed,setFailed]=useState(false);
+  useEffect(()=>{
+    const el=video.current;
+    if(!el||!motion||!enabled||failed)return;
+    const watcher=new IntersectionObserver(entries=>{
+      for(const entry of entries){
+        if(entry.isIntersecting&&entry.intersectionRatio>=0.5&&!document.hidden){
+          if(!el.getAttribute('src'))el.src=motion.url;
+          void el.play().catch(()=>{});
+        }else el.pause();
+      }
+    },{threshold:[0,0.5]});
+    const hide=()=>{if(document.hidden)el.pause();else{watcher.unobserve(el);watcher.observe(el);}};
+    watcher.observe(el);document.addEventListener('visibilitychange',hide);
+    return()=>{watcher.disconnect();document.removeEventListener('visibilitychange',hide);el.pause();};
+  },[motion,enabled,failed]);
+  return <div className="thumb"><img src={poster(row.id)} alt="" width="384" height="216" loading="lazy"/>
+    {motion&&!failed&&<video ref={video} className={loaded&&enabled?'motion-thumb shown':'motion-thumb'} poster={poster(row.id)} muted loop playsInline preload="none" aria-hidden="true" disablePictureInPicture onPlaying={()=>setLoaded(true)} onError={()=>setFailed(true)}/>}
+    <span className="duration">{time(row.durationFrames)}</span>
+    {motion&&<span className="video-chip">MP4</span>}
+  </div>;
+}
 const readSelection = () => catalog.find(row => '#'+row.id===location.hash)?.id ?? 'ScExplodedView';
 
 function App(){
@@ -20,6 +47,9 @@ function App(){
   const [selected,setSelected]=useState(readSelection);
   const [queue,setQueue]=useState<string[]>([]);
   const [notice,setNotice]=useState('');
+  const [previews,setPreviews]=useState<PreviewManifest>({});
+  const [animate,setAnimate]=useState(()=>!matchMedia('(prefers-reduced-motion: reduce)').matches&&!(navigator as Navigator&{connection?:{saveData?:boolean}}).connection?.saveData);
+  useEffect(()=>{let active=true;fetch('./preview-manifest.json').then(r=>r.ok?r.json():{}).then((m:PreviewManifest)=>{if(active)setPreviews(m);}).catch(()=>{});return()=>{active=false;};},[]);
   const [showPlan,setShowPlan]=useState(false);
   const player=useRef<PlayerRef>(null);
   const preview=useRef<HTMLElement>(null);
@@ -41,8 +71,8 @@ function App(){
     <main id="main" className="workspace"><aside className="categories"><h2>Browse library</h2><div className="category-list">{['all',...categories].map(c=><button key={c} aria-pressed={category===c} className={category===c?'active':''} onClick={()=>setCategory(c)}><span>{label(c)}</span><span className="count">{c==='all'?catalog.length:catalog.filter(r=>r.category===c).length}</span></button>)}</div><p className="side-note">Native Remotion · 30 fps<br/>All {catalog.length} proof frames verified.</p><a className="attribution" href={repo+'/blob/main/docs/third-party.md'}>Source &amp; licenses ↗</a></aside>
     <section className="results" id="shot-results"><div className="section-head"><h1>Find your next shot.</h1><p>Discover {catalog.length} frame-verified motion studies, then turn a selection into an editable film.</p></div>
     <div className="searchbox"><label className="sr-only" htmlFor="search">Search shots</label><input id="search" ref={search} value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search shots, camera moves, effects…" autoComplete="off"/>{query?<button aria-label="Clear search" onClick={()=>setQuery('')}>Clear</button>:<kbd>/</kbd>}</div>
-    <div className="resultline"><h2>{label(category)}</h2><span aria-live="polite">{visible.length} {visible.length===1?'shot':'shots'}</span></div>
-    {visible.length ? <div className="shot-grid">{visible.map(row=><button key={row.id} className={'shot-card '+(shot.id===row.id?'selected':'')} onClick={()=>select(row)} aria-pressed={shot.id===row.id} aria-label={'Preview '+title(row.id)}><div className="thumb"><img src={poster(row.id)} alt="" width="384" height="216" loading="lazy"/><span className="duration">{time(row.durationFrames)}</span></div><div className="card-info"><strong>{title(row.id)}</strong><span>{label(row.category)}</span></div></button>)}</div>:<div className="empty"><h3>No matching shots</h3><p>Try a broader keyword or another category.</p><button onClick={()=>{setQuery('');setCategory('all');}}>Reset filters</button></div>}
+    <div className="resultline"><h2>{label(category)}</h2><div className="result-actions">{Object.keys(previews).length>0&&<button className="motion-toggle" aria-pressed={animate} onClick={()=>setAnimate(v=>!v)}>{animate?'Pause previews':'Play previews'}</button>}<span aria-live="polite">{visible.length} {visible.length===1?'shot':'shots'}</span></div></div>
+    {visible.length ? <div className="shot-grid">{visible.map(row=><button key={row.id} className={'shot-card '+(shot.id===row.id?'selected':'')} onClick={()=>select(row)} aria-pressed={shot.id===row.id} aria-label={'Preview '+title(row.id)}><MotionThumb row={row} motion={previews[row.id]} enabled={animate}/><div className="card-info"><strong>{title(row.id)}</strong><span>{label(row.category)}</span></div></button>)}</div>:<div className="empty"><h3>No matching shots</h3><p>Try a broader keyword or another category.</p><button onClick={()=>{setQuery('');setCategory('all');}}>Reset filters</button></div>}
     </section>
     <aside className="inspector" ref={preview}><section aria-label="Shot preview"><button className="back-results" onClick={()=>document.getElementById("shot-results")?.scrollIntoView({block:"start"})}>↑ Back to shots</button><div className="panel-label"><span>Preview</span><span className="live-label">Native playback</span></div>
       <h2>{title(shot.id)}</h2><p className="description">{shot.use}</p>

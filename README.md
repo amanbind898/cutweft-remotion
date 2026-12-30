@@ -136,3 +136,7 @@ For sponsorship inquiries, open a [maintainer inquiry](https://github.com/amanbi
 ## Licensing
 
 The original Cutweft code, example graphics and documentation in this repository are [MIT-licensed](LICENSE). Imported Shotcraft source is separately Apache-2.0. Dependencies and linked resources retain their own terms; see [third-party notices](docs/third-party.md). In particular, Remotion has [separate license terms](https://www.remotion.dev/docs/license).
+
+### Public motion showcase
+
+[Open the public gallery](https://amanbind898.github.io/cutweft-remotion/) once the Pages deployment succeeds. The [motion gallery guide](docs/gallery.md) explains the lightweight MP4 previews and native live inspector. The public GitHub Pages workflow builds and validates the complete gallery from this repository, without checking video files into Git.
