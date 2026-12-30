@@ -1,3 +1,4 @@
+// Modified by Cutweft: demo presentation and branding adapted from Apache-2.0 Shotcraft source.
 // video-shotcraft 品牌件——demo 里出现 logo / 品牌名 / 宣传语时统一用这里：
 // 标志 <ShotcraftMark>（「镜刻 / Frame Chisel」：开口取景框 + 琥珀斜切，与 assets/brand/logo-mark.svg 同一组路径）、
 // 字标 <ShotcraftWordmark>、品牌色 BRAND、宣传文案库 PITCH。规范见 assets/brand/BRAND.md：
@@ -6,12 +7,12 @@
 import React from 'react';
 
 export const BRAND = {
-  name: 'video-shotcraft', // 正式名：全小写 + 连字符
-  short: 'Shotcraft', // 句中简称 / 空间受限时
-  repo: 'github.com/Vincentwei1021/video-shotcraft',
-  amber: '#D3923C', // 标志里的斜切色 = 品牌强调色
-  ink: '#171714', // 亮底上的取景框色
-  paper: '#F5F3EE', // 暗底上的取景框色（反白版）/ 浅色背景
+  name: 'Cutweft', // 正式名：全小写 + 连字符
+  short: 'Cutweft', // 句中简称 / 空间受限时
+  repo: 'github.com/amanbind898/cutweft-remotion',
+  amber: '#E9A570', // 标志里的斜切色 = 品牌强调色
+  ink: '#163A34', // 亮底上的取景框色
+  paper: '#F3EDDB', // 暗底上的取景框色（反白版）/ 浅色背景
   slate: '#B5B0A5', // 次级文字（暗底）
   font: '"Avenir Next", Avenir, Inter, "Helvetica Neue", "PingFang SC", Arial, sans-serif', // 字标字体
 } as const;
@@ -19,8 +20,8 @@ export const BRAND = {
 // 标志的两段路径（viewBox 0 0 128 128）：frame = 开口取景框，cut = 斜切。分开导出，方便分段做动画
 // （框先画出 / 斜切后划入、斜切单独上光等）。
 export const MARK_PATHS = {
-  frame: 'M16 16h96v26H42v44h70v26H16V16Z',
-  cut: 'M92 48h28L84 84H56l36-36Z',
+  frame: 'M20 45.33H106.67L94.67 61.33H20Z M20 72H106.67L94.67 88H20Z',
+  cut: 'M57.33 21.33H74.67L41.33 106.67H24Z M86.67 21.33H104L70.67 106.67H53.33Z',
 } as const;
 
 // 标志。tone='dark' 用于暗底（取景框反白），'light' 用于亮底；frameColor / cutColor 可覆盖。
@@ -38,7 +39,7 @@ export const ShotcraftMark: React.FC<{
         {/* 取景框：自左向右揭开 */}
         <clipPath id={`f${id}`}><rect x={16} y={0} width={96 * fp} height={128} /></clipPath>
         {/* 斜切：沿 45° 方向从左下划向右上 */}
-        <clipPath id={`c${id}`}><polygon points={`56,84 ${56 + 36 * cp},${84 - 36 * cp} ${84 + 36 * cp},${84 - 36 * cp} 84,84`} /></clipPath>
+        <clipPath id={`c${id}`}><rect x={0} y={128 * (1-cp)} width={128} height={128 * cp} /></clipPath>
       </defs>
       {fp > 0 && <path d={MARK_PATHS.frame} fill={frameColor ?? (tone === 'dark' ? BRAND.paper : BRAND.ink)} clipPath={fp < 1 ? `url(#f${id})` : undefined} />}
       {cp > 0 && <path d={MARK_PATHS.cut} fill={cutColor ?? BRAND.amber} clipPath={cp < 1 ? `url(#c${id})` : undefined} />}
@@ -66,10 +67,10 @@ export const ShotcraftWordmark: React.FC<{
 // （卡片数、star 数、用户数这类会变的数字不要写进画面）。
 export const PITCH = {
   en: {
-    motto: 'Frame motion. Craft the shot.', // 品牌短句（BRAND.md）
+    motto: 'Motion you can edit.', // 品牌短句（BRAND.md）
     taglines: [
-      'One prompt to a finished promo.',
-      'Cinematic product videos, crafted by your agent.',
+      'From shot recipes to an editable film.',
+      'Native motion studies, ready to adapt.',
       'Every shot, tuned in one place.',
       'Shot recipes for cinematic product films.',
       'Storyboard. Animate. Sound-design. Deliver.',
@@ -78,15 +79,15 @@ export const PITCH = {
       'Direct the film. Let the agent shoot it.',
     ],
     features: [
-      'Shot recipe cards', 'Real page captures', '2.5D camera moves', 'Beat-synced cuts',
-      'Film-grade SFX', 'Motion workbench', 'Remotion render', 'JianYing export',
+      'Shot recipe cards', 'Real page captures', '2.5D camera moves', 'Frame-timed cuts',
+      'Sound review', 'Motion library', 'Remotion render', 'JSON edit plans',
     ],
     praise: [
-      'Feels like a launch film from a real studio.',
-      'The first agent skill that actually understands pacing.',
-      'Our promo shipped the same afternoon.',
-      'Camera moves I would have keyframed for a week.',
-      'Motion design without the motion designer bill.',
+      'Reference shot: cinematic product reveal.',
+      'Reference shot: carefully paced typography.',
+      'Reference shot: editable product promo.',
+      'Reference shot: camera movement.',
+      'Reference shot: native Remotion motion study.',
     ],
     works: 'An agent skill for Claude Code & Codex · Built on Remotion',
   },

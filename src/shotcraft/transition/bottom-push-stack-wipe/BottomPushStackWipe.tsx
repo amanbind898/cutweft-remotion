@@ -1,3 +1,4 @@
+// Modified by Cutweft: demo presentation and branding adapted from Apache-2.0 Shotcraft source.
 // bottom-push-stack-wipe —— slack-promo 22–27s
 // 换章手法不变：新章连底色整屏从底边向上推入，把旧章刚性顶出画外（两层同速同缓动），连推三章，
 // 每章一种饱和底色，内容钉死在各自色底坐标系里随底色走；上缘接缝阴影是"顶出"的物理接触证据。
@@ -80,7 +81,7 @@ const ChannelCard: React.FC<{ frame: number }> = ({ frame }) => {
   const msg = springAt(frame, t0 + 12, { damping: 18, stiffness: 200 });
   const msgs = [
     { c: '#7c5cff', t: 'MK', name: 'Maya', time: '9:41', text: 'Cut a 30s launch film for our app.', mark: false },
-    { c: BRAND.ink, t: '', name: 'Shotcraft', time: '9:42', text: 'Storyboard ready: 12 shots, on beat.', mark: true },
+    { c: BRAND.ink, t: '', name: 'Cutweft', time: '9:42', text: 'Storyboard ready: 12 shots, on beat.', mark: true },
   ];
   return (
     <div style={{ width: 760, padding: '40px 44px 44px', fontFamily: SANS, color: '#0e1020' }}>

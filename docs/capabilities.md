@@ -4,7 +4,7 @@ Compared against the [Shotcraft README at 7c8f06b](https://github.com/Vincentwei
 
 | Workflow stage | Shotcraft provides | Cutweft today | Next useful addition |
 | --- | --- | --- | --- |
-| Discover | Searchable browser gallery with moving previews for 150 variants | 163 registered catalog entries (13 Cutweft + 150 Shotcraft), README reel, JSON search and native Studio | Web gallery with a moving preview and shareable URL per shot |
+| Discover | Searchable browser gallery with moving previews for 150 variants | 163 registered catalog entries (13 Cutweft + 150 Shotcraft), README reel, JSON search, native Studio and a live browser gallery | Host the static gallery publicly after review; add shot contracts and semantic tags |
 | Intake | Page capture, asset preparation and product brief | Brief and research files, checked-in handoff footage | Repeatable capture of user-approved product states |
 | Visual direction | Themed project template and sequence references | Card presets, editorial studies and a data-driven film preset | A reusable theme spanning type, charts, captions and transitions |
 | Assemble | Authored recipes, storyboard and editable project | Agent-generated JSON sequences now play as a single native composition | Transition overlaps and more input types |

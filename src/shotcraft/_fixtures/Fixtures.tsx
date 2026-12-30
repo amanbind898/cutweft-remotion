@@ -1,3 +1,4 @@
+// Modified by Cutweft: demo presentation and branding adapted from Apache-2.0 Shotcraft source.
 // 标准占位素材包（孵化轮 PLAYBOOK ③）——卡片组 + 假 dashboard 面板 + 标题字块。
 // Phase 0 质感升级后：外形几何与导出签名完全不变（Card 填满 w×h、同 padding 盒；
 // FakeDashboard 1920×1080、侧栏 220、顶栏 72、A=3×2 网格 pad36/gap28、B=5 行 pad36/gap20；
@@ -546,7 +547,7 @@ export const FakeDashboard: React.FC<{ variant?: 'A' | 'B'; tone?: Tone }> = ({ 
             <ShotcraftMark size={26} tone="dark" />
           </div>
           <div style={{ minWidth: 0 }}>
-            <div style={{ fontSize: 15, fontWeight: 650, color: p.sideInk, letterSpacing: '0.01em' }}>video-shotcraft</div>
+            <div style={{ fontSize: 15, fontWeight: 650, color: p.sideInk, letterSpacing: '0.01em' }}>cutweft</div>
             <div style={{ fontSize: 12, color: p.sideInk3, marginTop: 2 }}>Pro plan</div>
           </div>
         </div>
@@ -584,7 +585,7 @@ export const FakeDashboard: React.FC<{ variant?: 'A' | 'B'; tone?: Tone }> = ({ 
           padding: '0 32px', gap: 20, boxSizing: 'border-box', flex: 'none',
         }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 15, whiteSpace: 'nowrap' }}>
-            <span style={{ color: p.ink3 }}>video-shotcraft</span>
+            <span style={{ color: p.ink3 }}>cutweft</span>
             <Ic name="chevron" size={14} color={p.ink3} />
             <span style={{ color: p.ink, fontWeight: 600, letterSpacing: '-0.01em' }}>{variant === 'A' ? 'Overview' : 'Projects'}</span>
           </div>

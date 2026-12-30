@@ -1,3 +1,4 @@
+// Modified by Cutweft: demo presentation and branding adapted from Apache-2.0 Shotcraft source.
 // integration-hub-map v5 —— 批次 14 单点节奏修正：
 // 用户意见（逐字）"动作对了，但是需要翻的时候很快，最后快完成的时候变慢下来"
 // → rotateY 0→180° 改为快翻+尾段减速：强 ease-out（cubic），前 ~40% 时间
@@ -129,7 +130,7 @@ const HubPanel: React.FC<{ glow: number }> = ({ glow }) => (
 
 // ---------- 翻转前的旧页面（正面）：另一张页面，翻面后才得到中枢页 ----------
 const PARAS = [
-  'A 45-second launch film for the new pricing page, cut from real page captures. video-shotcraft drafted the storyboard from twelve shot recipe cards; the beat grid is locked to the soundtrack.',
+  'A 45-second launch film for the new pricing page, cut from real page captures. cutweft drafted the storyboard from twelve shot recipe cards; the beat grid is locked to the soundtrack.',
   'Camera moves are 2.5D push-ins with a crash zoom on the hero. Sound design lands a whoosh on every cut, and the first full render is already queued for review in the workbench.',
 ];
 const FrontPanel: React.FC<{ glow: number }> = ({ glow }) => (

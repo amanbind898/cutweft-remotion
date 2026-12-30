@@ -1,6 +1,6 @@
 # Motion library comparison
 
-Inventory of the 124 upstream cards and all 150 preview variants at [video-shotcraft revision 7c8f06b](https://github.com/Vincentwei1021/video-shotcraft/tree/7c8f06b6720833a48809f2201d8085b78fa4a486). The table links to upstream references for comparison. Cutweft now registers the imported Apache-2.0 demo implementations separately under the Shotcraft Studio folder with synthetic fixture textures. See [third-party notices](third-party.md) and the [runnable catalog](shots.md).
+Inventory of the 124 upstream cards and all 150 preview variants at [video-shotcraft revision 7c8f06b](https://github.com/Vincentwei1021/video-shotcraft/tree/7c8f06b6720833a48809f2201d8085b78fa4a486). The table links to upstream references for comparison. Cutweft now registers the imported Apache-2.0 demo implementations separately under the Adapted-motion-studies Studio folder with synthetic fixture textures. See [third-party notices](third-party.md) and the [runnable catalog](shots.md).
 
 ## Opening & Brand
 

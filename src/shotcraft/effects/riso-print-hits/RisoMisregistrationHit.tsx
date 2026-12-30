@@ -1,3 +1,4 @@
+// Modified by Cutweft: demo presentation and branding adapted from Apache-2.0 Shotcraft source.
 // 套印错位冲击帧（riso-misregistration-hit）——标题撞停瞬间裂成两份单色"印版"
 // （mix-blend-mode: multiply 叠在纸上），像 riso 印刷没对准版；两版反向错位（x 为主 y 少量）
 // 做衰减震荡 offset = A·cos(ωt)·exp(-t/τ) 抖两下，帧 72 啪地硬切回套准，带 4f scale 脉冲收束。
@@ -109,7 +110,7 @@ const Stamp: React.FC<{ s: number; o: number }> = ({ s, o }) => (
       <circle r={66} strokeWidth={3} />
     </g>
     <text fill={BLUE} style={{ fontFamily: FONT.mono, fontSize: 28, fontWeight: 700 }}>
-      <textPath href="#rmh-ring" textLength={540} lengthAdjust="spacing">ON REGISTER ✶ SHOTCRAFT ✶</textPath>
+      <textPath href="#rmh-ring" textLength={540} lengthAdjust="spacing">ON REGISTER ✶ CUTWEFT ✶</textPath>
     </text>
     {/* 标志内容框 x16–120 / y16–112，中心 (68,64)；缩到 ~66px 宽放进内圈 r66 */}
     <g transform="rotate(14) scale(0.64) translate(-68 -64)" fill={BLUE}>
@@ -173,7 +174,7 @@ export const RisoMisregistrationHit: React.FC = () => {
           fontFamily: FONT.mono, fontSize: 26, fontWeight: 600, letterSpacing: '0.12em', color: BLUE, mixBlendMode: 'multiply',
           opacity: ramp(frame, 0, 10, EASE.out),
         }}>
-          <span>VIDEO-SHOTCRAFT — Nº 07</span>
+          <span>CUTWEFT — Nº 07</span>
           <span>TWO-COLOUR RISO · 1 OF 300</span>
         </div>
         <div style={{ position: 'absolute', left: 120, right: 120, top: 150, height: 4, background: BLUE, mixBlendMode: 'multiply', transformOrigin: '0 50%', transform: `scaleX(${ramp(frame, 0, 18, EASE.snappy).toFixed(4)})` }} />

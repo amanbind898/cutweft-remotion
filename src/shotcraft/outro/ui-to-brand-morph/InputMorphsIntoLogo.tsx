@@ -1,3 +1,4 @@
+// Modified by Cutweft: demo presentation and branding adapted from Apache-2.0 Shotcraft source.
 // input-morphs-into-logo —— slack-promo 40–41s · B 式 input-morph-assemble
 //
 // 第二轮重设计（「字标构造图」· 瑞士网格亮场）：
@@ -299,7 +300,7 @@ export const InputMorphsIntoLogo: React.FC = () => {
             }}>
               {p.cut && (
                 <svg width={w} height={h} viewBox="56 48 64 36" preserveAspectRatio="none" style={{ display: 'block', overflow: 'visible' }}>
-                  <path d="M92 48h28L84 84H56l36-36Z" fill={p.color} />
+                  <path d="M57.33 21.33H74.67L41.33 106.67H24Z M86.67 21.33H104L70.67 106.67H53.33Z" fill={p.color} />
                 </svg>
               )}
             </div>

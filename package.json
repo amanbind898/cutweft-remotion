@@ -27,14 +27,18 @@
     "render:compact": "remotion render src/index.ts CardStackToFan out/CardStackToFan-compact.mp4 --props=./presets/compact.json",
     "proof:card": "remotion still src/index.ts CardStackToFan out/card-proof.png --frame=108 --scale=0.5",
     "shots": "node scripts/shots.mjs",
-    "test:shots": "node --test scripts/shots.test.mjs",
-    "proof:catalog": "node scripts/catalog-proofs.mjs"
+    "test:shots": "node --test scripts/shots.test.mjs scripts/gallery.test.mjs scripts/previews.test.mjs",
+    "proof:catalog": "node scripts/catalog-proofs.mjs",
+    "gallery": "node scripts/gallery.mjs --serve",
+    "build:gallery": "node scripts/gallery.mjs",
+    "render:previews": "node scripts/render-previews.mjs"
   },
   "dependencies": {
     "@fontsource-variable/inter": "5.2.5",
     "@remotion/bundler": "4.0.536",
     "@remotion/cli": "4.0.536",
     "@remotion/motion-blur": "4.0.536",
+    "@remotion/player": "4.0.536",
     "@remotion/renderer": "4.0.536",
     "react": "18.3.1",
     "react-dom": "18.3.1",
@@ -43,6 +47,7 @@
   "devDependencies": {
     "@types/react": "18.3.3",
     "@types/react-dom": "18.3.7",
-    "typescript": "5.5.4"
+    "typescript": "5.5.4",
+    "esbuild": "0.28.1"
   }
 }

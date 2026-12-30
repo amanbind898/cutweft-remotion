@@ -1,3 +1,4 @@
+// Modified by Cutweft: demo presentation and branding adapted from Apache-2.0 Shotcraft source.
 // document-typewriter-reveal —— 整页真排版文档在光标后自己"写"出来、侧栏跟进、历史条目逐个落入轨道
 // （第二轮重设计 · 极光暗场 · 悬浮应用窗）
 // 手法不变：内容块两两一对按节拍被"写"出（页面底色遮罩右锚收窄，强调色笔尖骑在揭示前沿，永远只有一个笔尖）；
@@ -84,12 +85,12 @@ const cueFor = (i: number) => 8 + Math.floor(i / 2) * 4.4;
 const WIPE = 9;
 
 const PAST_WEEKS = [
-  { week: '2026 第 27 周', date: '7月3日', title: '2026-W27 · Shotcraft Weekly' },
-  { week: '2026 第 26 周', date: '6月26日', title: '2026-W26 · Shotcraft Weekly' },
-  { week: '2026 第 25 周', date: '6月19日', title: '2026-W25 · Shotcraft Weekly' },
-  { week: '2026 第 24 周', date: '6月12日', title: '2026-W24 · Shotcraft Weekly' },
-  { week: '2026 第 23 周', date: '6月5日', title: '2026-W23 · Shotcraft Weekly' },
-  { week: '2026 第 22 周', date: '5月29日', title: '2026-W22 · Shotcraft Weekly' },
+  { week: '2026 第 27 周', date: '7月3日', title: '2026-W27 · Cutweft Weekly' },
+  { week: '2026 第 26 周', date: '6月26日', title: '2026-W26 · Cutweft Weekly' },
+  { week: '2026 第 25 周', date: '6月19日', title: '2026-W25 · Cutweft Weekly' },
+  { week: '2026 第 24 周', date: '6月12日', title: '2026-W24 · Cutweft Weekly' },
+  { week: '2026 第 23 周', date: '6月5日', title: '2026-W23 · Cutweft Weekly' },
+  { week: '2026 第 22 周', date: '5月29日', title: '2026-W22 · Cutweft Weekly' },
 ];
 const WEEK_Y0 = 228;
 const WEEK_H = 56;
