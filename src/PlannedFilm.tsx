@@ -1,4 +1,5 @@
-﻿import {AbsoluteFill, Audio, Sequence, staticFile} from 'remotion';
+import {shotcraft} from './shotcraft';
+import {AbsoluteFill, Audio, Sequence, staticFile} from 'remotion';
 import {TypeRegister, DeltaLedger, ClaimTicket} from './EditorialShots';
 import {CardStackToFan} from './CardStackToFan';
 import {EffectDemo, EFFECT_DEMOS} from './EffectsGallery';
@@ -23,6 +24,8 @@ export function checkFilm(plan: FilmProps) {
     const recipe = catalog.find(item => item.id === s.compositionId);
     if (!recipe || !inBounds(s) || s.start !== cursor || s.end-s.start > recipe.durationFrames)
       throw Error('Check the composition ID, contiguous frame ranges and native duration at '+s.label);
+    if (Object.hasOwn(shotcraft, s.compositionId) && Object.keys(s.props ?? {}).length)
+      throw Error('Imported Shotcraft demos use source-level customization, not plan props: '+s.compositionId);
     cursor = s.end;
   }
   if (cursor !== plan.durationFrames) throw Error('The last shot must end at durationFrames.');
@@ -40,6 +43,8 @@ export function checkFilm(plan: FilmProps) {
 
 function ShotView({shot}: {shot: Shot}) {
   const props = shot.props ?? {};
+  const upstream = Object.hasOwn(shotcraft, shot.compositionId) && shotcraft[shot.compositionId];
+  if (upstream) {const Shot = upstream; return <Shot/>;}
   switch (shot.compositionId) {
     case 'TypeRegister': return <TypeRegister {...props}/>;
     case 'DeltaLedger': return <DeltaLedger {...props}/>;

@@ -1,7 +1,7 @@
-﻿import assert from 'node:assert/strict';
+import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import {execFileSync, spawnSync} from 'node:child_process';
-import {existsSync} from 'node:fs';
+import {existsSync, readFileSync} from 'node:fs';
 import {validate} from './edit-review.mjs';
 
 const run = (...args) => JSON.parse(execFileSync(process.execPath,['scripts/shots.mjs', ...args],{encoding:'utf8'}));
@@ -19,4 +19,20 @@ test('discovery resolves every source and proof within the edit timeline', () =>
   assert.equal(map.shots[1].start,rows[0].durationFrames);
   assert.equal(map.shots[1].proofFrame,map.shots[1].start+rows[1].proofFrame);
   assert.notEqual(spawnSync(process.execPath,['scripts/shots.mjs','plan','unknown']).status,0);
+});
+
+test('Shotcraft catalog stays in sync with its native registry and attributed fixtures', () => {
+  const rows = run('list').filter(row => row.id.startsWith('Sc'));
+  assert.ok(rows.length >= 150, 'Preserve all 150 imported variants');
+  assert.equal(new Set(rows.map(row => row.source)).size, rows.length);
+  const registry = readFileSync('src/shotcraft/index.ts', 'utf8');
+  for (const row of rows) assert.match(registry, new RegExp('\\b'+row.id+':'));
+  assert.ok(existsSync('src/shotcraft/LICENSE'));
+  const layout = JSON.parse(readFileSync('src/shotcraft/_textures/live-layout.json','utf8'));
+  const visit = value => {
+    if (!value || typeof value !== 'object') return;
+    if (typeof value.file === 'string') assert.ok(existsSync('public/textures/live/'+value.file), value.file);
+    Object.values(value).forEach(visit);
+  };
+  visit(layout);
 });
