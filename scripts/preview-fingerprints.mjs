@@ -48,7 +48,7 @@ export async function previewFingerprints(root, catalog) {
     ...(await walk(root,'presets')).filter(name=>name!=='presets/shots.json')
   ];
   for(const name of ['remotion.config.ts','remotion.config.js','remotion.config.mjs']){
-    if((await stat(resolve(root,name),{throwIfNoEntry:false}))?.isFile()) shared.push(name);
+    try {if((await stat(resolve(root,name))).isFile()) shared.push(name);} catch(error) {if(error.code!=='ENOENT')throw error;}
   }
   let conservative=result.warnings.length>0;
   const sourceFiles=await walk(root,'src');
