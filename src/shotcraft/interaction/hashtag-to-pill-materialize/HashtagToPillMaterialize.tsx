@@ -1,3 +1,4 @@
+// Modified by Cutweft: demo presentation and branding adapted from Apache-2.0 Shotcraft source.
 // hashtag-to-pill-materialize（bear-app 18–21.5s 重做版，按原片密帧逐帧对照）
 // 原片实测节奏（25fps 逐帧）：
 //  1) 白底居中打字 "#music"：几何无衬线（Futura 气质）、中灰墨色、红色实心光标恒亮不闪、人手节奏
@@ -172,7 +173,7 @@ export const HashtagToPillMaterialize: React.FC = () => {
             fontSize: 70, fontWeight: 500, color: C.body, lineHeight: 1.33, letterSpacing: 0.3,
           }}>
             A few camera moves I keep stealing from<br />
-            video-shotcraft: the crash zoom, the orbit,<br />
+            cutweft: the crash zoom, the orbit,<br />
             the whip pan. Welcome. Bring popcorn.
           </div>
         </>

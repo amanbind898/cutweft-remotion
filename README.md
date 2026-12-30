@@ -21,9 +21,18 @@
 
 ## Motion library
 
-**163 native Remotion compositions:** 13 original Cutweft catalog shots plus 150 attributed [Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) demo variants across 10 categories. Search IDs with the CLI or open the Shotcraft folders in Studio. The imported demos are source-editable examples; unlike native prop-driven shots, they require TSX edits to change their content. Browse [all 163 rendered proof frames](docs/shots.md), select any ID in native Studio and play the full animation. Review [license notices](docs/third-party.md).
+**163 native Remotion compositions:** 13 original Cutweft catalog shots plus 150 attributed [Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) demo variants across 10 categories. Search IDs with the CLI or open the Adapted-motion-studies folders in Studio. The imported demos are source-editable examples; unlike native prop-driven shots, they require TSX edits to change their content. Browse [all 163 rendered proof frames](docs/shots.md), select any ID in native Studio and play the full animation. Review [license notices](docs/third-party.md).
 
 <a href="docs/shots.md"><img src="docs/media/catalog/camera.jpg" width="100%" alt="Gallery of actual camera and spatial motion proof frames"></a>
+
+## Live motion gallery
+
+```sh
+npm ci
+npm run gallery
+```
+
+Open the local address shown in the terminal. Search every verified shot, play the actual native composition, copy its ID or shareable hash URL, and assemble a downloadable JSON plan. `npm run build:gallery` creates a static, hostable build at `out/gallery`. Gallery UI and demo previews use the Cutweft identity; adapted source remains credited separately. See [gallery guide](docs/gallery.md) and the [engineering roadmap](docs/roadmap.md).
 
 ## Try a shot
 

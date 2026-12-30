@@ -1,3 +1,4 @@
+// Modified by Cutweft: demo presentation and branding adapted from Apache-2.0 Shotcraft source.
 // glitch-cycle — 乱码轮播：同一行等宽槽位循环轮播 4 条状态短语，每条头尾按概率关键帧
 // [1,0,0,0.1,0,0,1] 全乱码、中段偶发单字抖动，切换瞬间叠 RGB 分离、整行位移与水平撕裂；
 // 末条概率收 0 保证收尾干净。
@@ -145,7 +146,7 @@ export const GlitchCycle: React.FC = () => {
             }} />
             <span style={{ color: done ? L.ink : L.ink2, fontWeight: 600 }}>{done ? 'RENDERED' : 'RENDERING'}</span>
             <span style={{ color: L.ink3 }}>·</span>
-            <span>shotcraft/launch-film</span>
+            <span>cutweft/launch-film</span>
             <span style={{ marginLeft: 'auto', color: L.ink3 }}>#4127</span>
           </div>
 

@@ -1,3 +1,4 @@
+// Modified by Cutweft: demo presentation and branding adapted from Apache-2.0 Shotcraft source.
 // letterspace-materialize v3 —— 按批次 11 用户意见修正（截图 superhuman，4 张）：
 // ① 字形比例改宽：v2 竖长（60x100），对照终态截图字高≈50/字宽≈58（宽高比≈1.15），
 //    v3 重绘全部骨架字形到 78x64 视框（字面 58x54），方正略宽 + 细笔画 + 大字距；
@@ -27,12 +28,14 @@ const GLYPHS: Record<string, { w: number; d: string }> = {
   h: { w: 41, d: 'M 5 5 L 5 59 M 5 38 C 5 27, 12 22, 20.5 22 C 30 22, 36 27, 36 37 L 36 59' },
   t: { w: 26, d: 'M 12 8 L 12 59 M 3 22 L 23 22' },
   c: { w: 42, d: 'M 37.2 28.6 A 18.5 18.5 0 1 0 37.2 52.4' },
+  u: { w: 42, d: 'M 5 22 L 5 44 C 5 54 11 59 20 59 C 30 59 37 51 37 41 L 37 22 M 37 42 L 37 59' },
+  w: { w: 60, d: 'M 4 22 L 17 59 L 30 30 L 43 59 L 56 22' },
   r: { w: 28, d: 'M 5 22 L 5 59 M 5 38 C 5 27, 13 22, 24 23' },
   a: { w: 46, d: 'M 41.5 40.5 A 18.5 18.5 0 0 0 4.5 40.5 A 18.5 18.5 0 0 0 41.5 40.5 M 41.5 22 L 41.5 59' },
   f: { w: 26, d: 'M 23 7 C 17 4, 11 6, 11 14 L 11 59 M 3 22 L 22 22' },
 };
 
-const WORD = 'video-shotcraft';
+const WORD = 'cutweft';
 const GLYPH_SCALE = 1.3; // 视框 → 屏幕放大倍数
 const GLYPH_H = 64 * GLYPH_SCALE; // 字行高（屏幕 px）
 const TRACK = 30; // 字距（屏幕 px）：大字距是本卡身份

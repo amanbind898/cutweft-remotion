@@ -1,3 +1,4 @@
+// Modified by Cutweft: demo presentation and branding adapted from Apache-2.0 Shotcraft source.
 // countdown-arc-scatter — 表盘数字扫过：等大数字沿大弧切向排布，整盘扫过 96° 后急停，
 // "5" 停在弧顶随即平移落位成标题首字符，其余数字带 blur 原地散去，标题逐词模糊淡入、末词转强调色。
 //
@@ -208,7 +209,7 @@ export const CountdownArcScatter: React.FC = () => {
             fontFamily: FONT.mono, fontSize: 34, color: L.ink2, letterSpacing: '0.01em', padding: '14px 30px',
             border: `1.5px solid ${alpha(L.ink, 0.18)}`, borderRadius: 12, background: alpha('#ffffff', 0.35),
           }}>
-            <span style={{ color: L.accent }}>$</span> npx skills add Vincentwei1021/video-shotcraft
+            <span style={{ color: L.accent }}>$</span> npm run dev
           </div>
         </div>
       </AbsoluteFill>

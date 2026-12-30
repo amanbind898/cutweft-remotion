@@ -1,3 +1,4 @@
+// Modified by Cutweft: demo presentation and branding adapted from Apache-2.0 Shotcraft source.
 // draw-svg-trace —— 描边生长圈注（第二轮重设计 · 纸墨编辑风）
 // 手法不变：一条带笔头的墨线沿元素轮廓跑一圈把它"画"出来 → 闭合瞬间加深加粗（白底上不用发光）→
 // 描边交棒给元素自身边框、内容上墨 → 同一套路短版给重点词画一笔下划线。
@@ -154,7 +155,7 @@ export const DrawSvgTrace: React.FC = () => {
               )}
             </div>
             <div style={{ marginTop: 44, ...type(32, 450), lineHeight: 1.35, color: L.ink2, ...rise(3) }}>
-              Every cut snaps to the downbeat. Rendered by video-shotcraft.
+              Every cut snaps to the downbeat. Rendered by cutweft.
             </div>
           </div>
 

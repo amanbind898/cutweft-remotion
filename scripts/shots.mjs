@@ -1,3 +1,4 @@
+import {buildPlan, searchCatalog} from '../src/catalog-model.mjs';
 import {readFileSync, writeFileSync} from 'node:fs';
 
 const catalog = JSON.parse(readFileSync(new URL('../presets/shots.json', import.meta.url), 'utf8'));
@@ -12,19 +13,10 @@ const query = terms.join(' ').trim().toLowerCase();
 if (action === 'list' && !query) {
   console.log(JSON.stringify(catalog, null, 2));
 } else if (action === 'find' && query) {
-  const words = query.split(/\s+/);
-  const matches = catalog.filter(shot => words.every(word =>
-    [shot.id, shot.category, shot.use].join(' ').toLowerCase().includes(word)));
+  const matches = searchCatalog(catalog, query);
   console.log(JSON.stringify(matches, null, 2));
 } else if (action === 'plan' && terms.length && terms.every(id => catalog.some(shot => shot.id === id))) {
-  let cursor = 0;
-  const shots = terms.map(id => {
-    const entry = catalog.find(shot => shot.id === id);
-    const start = cursor;
-    cursor += entry.durationFrames;
-    return {label: id, compositionId: id, start, end: cursor, proofFrame: start + entry.proofFrame};
-  });
-  const json = JSON.stringify({fps: 30, durationFrames: cursor, shots, captions: [], sounds: []}, null, 2);
+  const json = JSON.stringify(buildPlan(catalog, terms), null, 2);
   if (outputIndex < 0) console.log(json);
   else writeFileSync(args.at(-1), json+'\n', {flag:'wx'});
 

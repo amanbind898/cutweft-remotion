@@ -1,3 +1,4 @@
+// Modified by Cutweft: demo presentation and branding adapted from Apache-2.0 Shotcraft source.
 // doc-park-left-pill-deal — Doc Park 文档靠左 + 结论慢发牌（motion-lab 定稿转原生 Remotion）
 // 扫描结束文档不淡出，而是向左滑出只露约 35% 宽并微缩到 0.92；右侧按旁白节奏
 // 慢速发牌三张白底描边药丸（outBack 弹入），每张落定后其下方走逐词加深字幕、
@@ -113,8 +114,8 @@ const Caption: React.FC<{
 const DW = 250, DH = 190;
 type Line = { y: number; kind: 'title' | 'meta' | 'h' | 'p'; text: string; mark?: number };
 const DOC: Line[] = [
-  { y: 17, kind: 'title', text: 'Launch film brief · video-shotcraft' },
-  { y: 30, kind: 'meta', text: 'Prepared by the Shotcraft agent  ·  Oct 2  ·  12 captures' },
+  { y: 17, kind: 'title', text: 'Launch film brief · cutweft' },
+  { y: 30, kind: 'meta', text: 'Prepared by the Cutweft agent  ·  Oct 2  ·  12 captures' },
   { y: 53, kind: 'h', text: 'PRODUCT' },
   { y: 63, kind: 'p', text: 'Agent skill for Claude Code and Codex, rendered with Remotion.' },
   { y: 73, kind: 'p', text: 'Takes a frontend repo, real page captures and a one-line prompt.' },
@@ -128,7 +129,7 @@ const DOC: Line[] = [
   { y: 161, kind: 'p', text: 'Cards should pour in fast enough to feel like a full catalogue.' },
   { y: 171, kind: 'p', text: 'Keep the 2.5D camera moving; no frame should sit dead for long.' },
   { y: 185, kind: 'h', text: 'ENDING' },
-  { y: 195, kind: 'p', text: 'Every cut should resolve on the Frame Chisel mark at the close.', mark: 2 },
+  { y: 195, kind: 'p', text: 'Every cut should resolve on the Woven ribbon mark at the close.', mark: 2 },
   { y: 205, kind: 'p', text: 'Hold the final lockup for a full second before the music tails.' },
   { y: 215, kind: 'p', text: 'The wordmark stays lowercase; amber is the only accent colour.' },
   { y: 229, kind: 'h', text: 'AUDIO' },

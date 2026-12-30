@@ -1,3 +1,4 @@
+// Modified by Cutweft: demo presentation and branding adapted from Apache-2.0 Shotcraft source.
 // 比分砸落入场（score-slam）——体育转播比分弹窗式 slam：比分卡从镜头前 2.6 倍大小加速砸到屏心，
 // 落点帧同帧起爆三件套（冲击环 + 碎片火花 + 震屏），砸落带一次压缩过冲回弹落定。
 //
@@ -245,7 +246,7 @@ export const ScoreSlam: React.FC = () => {
 
           {/* 标题 + 副句 */}
           <div style={{ position: 'absolute', left: 0, right: 0, top: CY + CH / 2 + 92, textAlign: 'center', font: `800 84px ${FONT.sans}`, letterSpacing: '-0.04em', color: L.ink, lineHeight: 1 }}>
-            <TextReveal text="Shotcraft lifts the" by="word" variant="rise" start={36} each={16} gap={4} />
+            <TextReveal text="Cutweft lifts the" by="word" variant="rise" start={36} each={16} gap={4} />
             <span style={{ color: GOLD }}>
               <TextReveal text=" Cup." by="word" variant="rise" start={48} each={16} gap={4} />
             </span>

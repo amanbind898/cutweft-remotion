@@ -1,3 +1,4 @@
+// Modified by Cutweft: demo presentation and branding adapted from Apache-2.0 Shotcraft source.
 // diagram-cascade-build —— miro-promo 104–116s
 // prompt 打字 → 结构图逐层级联生成（根 → 2 子 → 4 孙），连线先于节点生长，成树后整棵呼吸一拍。
 //
@@ -32,7 +33,7 @@ const L = LOOKS.aurora;
 const A1 = L.accent; // 紫
 const A2 = L.accent2; // 粉（点缀：渐变另一端）
 
-const PROMPT = 'Map the data model for Shotcraft'; // 与原句同节奏：提交帧仍是 50f
+const PROMPT = 'Map the data model for Cutweft'; // 与原句同节奏：提交帧仍是 50f
 const TYPE_START = 8;
 // 每个字符的敲击间隔（帧）：确定性"人手节奏"——词间空格多停半拍
 const charGap = (i: number) => (PROMPT[i] === ' ' ? 1.7 : 0.95 + 0.25 * Math.abs(Math.sin(i * 2.17)));

@@ -1,3 +1,4 @@
+// Modified by Cutweft: demo presentation and branding adapted from Apache-2.0 Shotcraft source.
 // orbit-ring-title-open — 环形卡阵标题开场
 // 八张 16:9 内容卡按 45° 均布在椭圆上匀速公转（卡身永不倾斜，纵深只由 sin(θ) 给出缩放、
 // z 序、景深与明暗），入场期卡内容冻结首帧、环撑开落定后统一开播；居中标题逐字解糊下沉落定，
@@ -199,7 +200,7 @@ const TileTerminal: React.FC = () => {
         {[0.5, 0.3, 0.2].map((o, i) => <div key={i} style={{ width: 20, height: 20, borderRadius: 10, background: `rgba(220,255,170,${o})` }} />)}
       </div>
       <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
-        <T size={30} mono color={LIME}>~/shotcraft</T>
+        <T size={30} mono color={LIME}>~/cutweft</T>
         {TERM.map((row, i) => {
           const p = F(f, 8 + i * 11, 20 + i * 11, Easing.linear);
           const n = Math.round(row.t.length * p);

@@ -1,3 +1,4 @@
+// Modified by Cutweft: demo presentation and branding adapted from Apache-2.0 Shotcraft source.
 // terminal-3d —— 三个终端窗散布 3D 空间，相机窗间飞行（途中拉远），每到一窗打字机敲命令、结果逐行吐出。
 // 手法不变：窗口姿态表 → 相机逆变换；两段飞行各带一个正弦拉远鼓包；离焦窗虚化；飞行中不打字。
 //
@@ -162,16 +163,16 @@ const C = { key: L.ink3, val: L.ink, dim: L.ink2, ok: L.accent };
 type Win = { step: string; name: string; path: string; cmd: string; lines: Line[] };
 const WINS: Win[] = [
   {
-    step: '01', name: 'storyboard', path: '~/promo', cmd: 'shotcraft init',
+    step: '01', name: 'storyboard', path: '~/promo', cmd: 'npm run shots -- list',
     lines: [
       { mark: 'spin', at: 0, segs: [['template   ', C.key], ['ink-press', C.val]] },
       { mark: 'spin', at: 4, segs: [['shots      ', C.key], ['12 recipe cards', C.val], [' · 2.5D', C.dim]] },
       { mark: 'spin', at: 8, segs: [['audio      ', C.key], ['beat grid at ', C.dim], ['120 bpm', C.val]] },
-      { mark: 'pass', at: 14, segs: [['ready      ', C.ok], ['next: shotcraft render', C.val]] },
+      { mark: 'pass', at: 14, segs: [['ready      ', C.ok], ['next: npm run proof:card', C.val]] },
     ],
   },
   {
-    step: '02', name: 'render', path: '~/promo', cmd: 'shotcraft render',
+    step: '02', name: 'render', path: '~/promo', cmd: 'npm run proof:card',
     lines: [
       { at: 0, segs: [] }, // 进度格 + 计数（特殊绘制）
       { at: 10, segs: [['DONE ', C.ok], [' act-1/opening     ', C.val], [' 8', C.dim]] },
@@ -181,7 +182,7 @@ const WINS: Win[] = [
     ],
   },
   {
-    step: '03', name: 'export', path: '~/promo', cmd: 'shotcraft export',
+    step: '03', name: 'export', path: '~/promo', cmd: 'npm run render:card',
     lines: [
       { mark: 'spin', at: 0, segs: [['mix        ', C.key], ['voice + sfx', C.val], [' · -14 LUFS', C.dim]] },
       { mark: 'spin', at: 4, segs: [['encode     ', C.key], ['h264 · 1080p30', C.val]] },

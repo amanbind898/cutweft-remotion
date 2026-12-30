@@ -30,7 +30,7 @@ export const Root = () => (
     <Composition id="PlannedFilm" component={PlannedFilm} defaultProps={sampleFilm} fps={30}
       width={1920} height={1080} durationInFrames={sampleFilm.durationFrames}
       calculateMetadata={({props}) => {checkFilm(props); return {durationInFrames:props.durationFrames};}}/>
-    <Folder name="Shotcraft">
+    <Folder name="Adapted-motion-studies">
       {Array.from(new Set(catalog.filter(row => shotcraft[row.id]).map(row => row.category))).map(category =>
         <Folder key={category} name={category}>
           {catalog.filter(row => row.category === category && shotcraft[row.id]).map(row =>

@@ -1,3 +1,4 @@
+// Modified by Cutweft: demo presentation and branding adapted from Apache-2.0 Shotcraft source.
 // product-card-progressive-assemble — 详情卡像被逐字段抓取般自建
 // 图 → 标题 → 分类 pill → 价格（原价被划线降级、新价 spring 跳出）→ 正文逐行 + 马克笔高亮 → 色卡 → 按钮，
 // 整卡全程极慢前推。价格降级是全片唯一的"改变"事件，放在中段最显眼处。
@@ -191,10 +192,10 @@ export const ProductCardProgressiveAssemble: React.FC = () => {
 
         {/* 眉标 + 标题 */}
         <div style={{ position: 'absolute', left: COL, top: 66, fontFamily: FONT.mono, fontSize: 22, letterSpacing: '0.18em', color: L.ink3, ...rise(title, 10) }}>
-          VIDEO-SHOTCRAFT · AGENT SKILL
+          CUTWEFT · AGENT SKILL
         </div>
         <div style={{ position: 'absolute', left: COL - 4, top: 104, ...type(112, 720), color: L.ink, letterSpacing: '-0.045em', whiteSpace: 'nowrap', ...rise(landP(frame, 'title', 2), 26) }}>
-          Shotcraft
+          Cutweft
         </div>
 
         {/* 分类 pill：错峰 pop */}

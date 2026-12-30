@@ -20,9 +20,9 @@ Use the composition ID in Studio or with the native Remotion CLI. All 163 catalo
 | [CardStackToFan](../src/CardStackToFan.tsx) | ui | Open a stack into a readable selection of cards. | 108 |
 | [CardStackToFanCompact](../src/CardStackToFan.tsx) | ui | Present the same fan with compact spacing. | 108 |
 
-## Imported Shotcraft demos (150)
+## Adapted motion studies (150)
 
-These are reference implementations with fixed default content; customize the TSX before a production cut. Use the Sc-prefixed ID to find the composition in Studio or generate a plan. Attribution: [Apache-2.0 / pinned upstream revision](third-party.md).
+These are Shotcraft-derived, Cutweft-branded reference implementations with fixed default content; customize the TSX before a production cut. Use the Sc-prefixed ID to find the composition in Studio or generate a plan. Attribution: [Apache-2.0 / pinned upstream revision](third-party.md).
 
 ### Opening (10)
 

@@ -1,0 +1,45 @@
+name: Cutweft CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, 'feat/**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cutweft-ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validate native motion workflow
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install locked packages
+        run: npm ci
+      - name: Typecheck and catalog tests
+        run: |
+          npm run typecheck
+          npm run test:shots
+          npm run test:workflow
+      - name: Verify production edits and audio
+        run: |
+          command -v ffmpeg
+          command -v ffprobe
+          npm run test:production
+      - name: Build static gallery
+        run: npm run build:gallery
+      - name: Sample native render proofs
+        run: npm run proof:catalog -- TypeRegister ScTypeAndFilter ScPageWaterfallWall ScBrandInkOpen ScLetterspaceMaterialize

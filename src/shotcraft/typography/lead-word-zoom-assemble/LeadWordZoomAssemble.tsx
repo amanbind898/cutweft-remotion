@@ -1,3 +1,4 @@
+// Modified by Cutweft: demo presentation and branding adapted from Apache-2.0 Shotcraft source.
 // lead-word-zoom-assemble — 首词推近落位组句
 // 首词以 2.3 倍字号占据画面中央，hold 期间继续向观众推近 6%，随后一条曲线同时
 // 完成「缩回终字号」与「整行左滑到最终排布」，后续词从右侧各自槽位外 0.5em 推入；
@@ -26,8 +27,8 @@ import {
 export const LEAD_WORD_ZOOM_ASSEMBLE_DURATION = 84; // 2.8s @30fps
 
 // ---- 编舞常量 ----
-const TEXT = 'Introducing video-shotcraft';
-const HIGHLIGHT_WORD = 'video-shotcraft'; // 精确匹配的词换强调色：品牌词落位那一下自带高亮
+const TEXT = 'Introducing cutweft';
+const HIGHLIGHT_WORD = 'cutweft'; // 精确匹配的词换强调色：品牌词落位那一下自带高亮
 const FONT_SIZE = 96;
 const INITIAL_SCALE = 2.3; // 首词起手放大倍数
 const INTRO_DURATION = 6; // f：首词淡入

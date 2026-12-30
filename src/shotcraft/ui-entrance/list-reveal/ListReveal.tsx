@@ -1,3 +1,4 @@
+// Modified by Cutweft: demo presentation and branding adapted from Apache-2.0 Shotcraft source.
 // list-reveal — 菜单逐项找位 + 整体慢漂移（两层不相干的运动）
 //
 // 第二轮重设计（石墨暗场 · 侧边栏海报）：
@@ -136,7 +137,7 @@ export const ListReveal: React.FC = () => {
       {/* 右侧标题：列表铺到一半才进 */}
       <div style={{ position: 'absolute', left: 1010, top: 336, width: 780 }}>
         <div style={{ ...type(24, 600, { mono: true }), letterSpacing: '0.16em', color: L.accent2, opacity: ramp(frame, 40, 16, EASE.out) }}>
-          video-shotcraft · workbench
+          cutweft · workbench
         </div>
         <div style={{ ...type(120, 760), color: L.ink, marginTop: 26 }}>
           <TextReveal text={'Every shot,\nwithin reach.'} by="line" start={46} each={22} gap={7} />

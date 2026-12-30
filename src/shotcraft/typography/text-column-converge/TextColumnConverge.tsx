@@ -1,3 +1,4 @@
+// Modified by Cutweft: demo presentation and branding adapted from Apache-2.0 Shotcraft source.
 // text-column-converge —— raycast-teams（实测素材 28–36s 段）重做版：
 // 原片测量（1280 宽）：NEW 左缘钉死 x=412，特性词右缘钉死 x=867，
 // 两词到左右屏边距相等（412 vs 413），轮换期间间距完全不收缩；
@@ -19,7 +20,7 @@ import { FONT, Grain, SpeedBlur, Vignette, ramp, EASE } from '../../_fixtures/Po
 
 // 词轮换表：停留帧数不均（机器节奏），全程钉在右缘，不做间距收缩
 // 内容换成 video-shotcraft：八个特性词轮换，末词是全小写字标 video-shotcraft（字标规范：不做全大写）
-const BRAND_WORD = 'video-shotcraft';
+const BRAND_WORD = 'cutweft';
 const STEPS: { word: string; dur: number }[] = [
   { word: 'SHOT RECIPE CARDS', dur: 16 },
   { word: 'PAGE CAPTURES', dur: 12 },
