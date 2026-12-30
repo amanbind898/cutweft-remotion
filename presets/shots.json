@@ -1,0 +1,1306 @@
+[
+  {
+    "id": "TypeRegister",
+    "category": "typography",
+    "use": "Align colored printing plates to reveal a title.",
+    "proofFrame": 48,
+    "source": "src/EditorialShots.tsx",
+    "durationFrames": 90
+  },
+  {
+    "id": "DeltaLedger",
+    "category": "data",
+    "use": "Compare before and after latency on a shared scale.",
+    "proofFrame": 66,
+    "source": "src/EditorialShots.tsx",
+    "durationFrames": 105
+  },
+  {
+    "id": "ClaimTicket",
+    "category": "interaction",
+    "use": "Move one job from a queue to a worker and confirm the claim.",
+    "proofFrame": 68,
+    "source": "src/EditorialShots.tsx",
+    "durationFrames": 90
+  },
+  {
+    "id": "PixelatedMatchCut",
+    "category": "transition",
+    "use": "The sun stays fixed while the image breaks into blocks.",
+    "proofFrame": 45,
+    "source": "src/EffectsGallery.tsx",
+    "durationFrames": 90
+  },
+  {
+    "id": "AdvancingMaskReveal",
+    "category": "transition",
+    "use": "A moving edge uncovers the shot underneath.",
+    "proofFrame": 45,
+    "source": "src/EffectsGallery.tsx",
+    "durationFrames": 90
+  },
+  {
+    "id": "SplitOpen",
+    "category": "transition",
+    "use": "Both halves pull away from the same seam.",
+    "proofFrame": 45,
+    "source": "src/EffectsGallery.tsx",
+    "durationFrames": 90
+  },
+  {
+    "id": "StaggeredBands",
+    "category": "transition",
+    "use": "Alternating strips slide in, then lock into one image.",
+    "proofFrame": 45,
+    "source": "src/EffectsGallery.tsx",
+    "durationFrames": 90
+  },
+  {
+    "id": "InkMorph",
+    "category": "transition",
+    "use": "An irregular ink contour grows into a full-frame reveal.",
+    "proofFrame": 45,
+    "source": "src/EffectsGallery.tsx",
+    "durationFrames": 90
+  },
+  {
+    "id": "FocusShift",
+    "category": "camera",
+    "use": "Focus moves from the brass arch to the ceramic disk.",
+    "proofFrame": 45,
+    "source": "src/EffectsGallery.tsx",
+    "durationFrames": 90
+  },
+  {
+    "id": "PassingImages",
+    "category": "camera",
+    "use": "Three prints cross the frame at different depths.",
+    "proofFrame": 45,
+    "source": "src/EffectsGallery.tsx",
+    "durationFrames": 90
+  },
+  {
+    "id": "ContactLighting",
+    "category": "light",
+    "use": "Light blooms where the puck touches the surface.",
+    "proofFrame": 45,
+    "source": "src/EffectsGallery.tsx",
+    "durationFrames": 90
+  },
+  {
+    "id": "CardStackToFan",
+    "category": "ui",
+    "use": "Open a stack into a readable selection of cards.",
+    "proofFrame": 108,
+    "source": "src/CardStackToFan.tsx",
+    "durationFrames": 240
+  },
+  {
+    "id": "CardStackToFanCompact",
+    "category": "ui",
+    "use": "Present the same fan with compact spacing.",
+    "proofFrame": 108,
+    "source": "src/CardStackToFan.tsx",
+    "durationFrames": 240
+  },
+  {
+    "id": "ScCraneRiseReveal",
+    "category": "opening",
+    "use": "crane rise reveal / Crane Rise Reveal",
+    "proofFrame": 82,
+    "source": "src/shotcraft/opening/crane-rise-reveal/CraneRiseReveal.tsx",
+    "durationFrames": 165
+  },
+  {
+    "id": "ScDatavizLandscapeOpen",
+    "category": "opening",
+    "use": "dataviz landscape open / Dataviz Landscape Open",
+    "proofFrame": 90,
+    "source": "src/shotcraft/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx",
+    "durationFrames": 180
+  },
+  {
+    "id": "ScFracture",
+    "category": "opening",
+    "use": "fracture / Fracture",
+    "proofFrame": 78,
+    "source": "src/shotcraft/opening/fracture/Fracture.tsx",
+    "durationFrames": 156
+  },
+  {
+    "id": "ScIconFieldColorize",
+    "category": "opening",
+    "use": "icon field colorize / Icon Field Colorize",
+    "proofFrame": 85,
+    "source": "src/shotcraft/opening/icon-field-colorize/IconFieldColorize.tsx",
+    "durationFrames": 170
+  },
+  {
+    "id": "ScLetterspaceMaterialize",
+    "category": "opening",
+    "use": "letterspace materialize / Letterspace Materialize",
+    "proofFrame": 52,
+    "source": "src/shotcraft/opening/letterspace-materialize/LetterspaceMaterialize.tsx",
+    "durationFrames": 105
+  },
+  {
+    "id": "ScMagicianCardFlourish",
+    "category": "opening",
+    "use": "magician card flourish / Magician Card Flourish",
+    "proofFrame": 78,
+    "source": "src/shotcraft/opening/magician-card-flourish/MagicianCardFlourish.tsx",
+    "durationFrames": 156
+  },
+  {
+    "id": "ScOrbitRingTitleOpen",
+    "category": "opening",
+    "use": "orbit ring title open / Orbit Ring Title Open",
+    "proofFrame": 75,
+    "source": "src/shotcraft/opening/orbit-ring-title-open/OrbitRingTitleOpen.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScSpotlightHeroCard",
+    "category": "opening",
+    "use": "spotlight hero card / Spotlight Hero Card",
+    "proofFrame": 86,
+    "source": "src/shotcraft/opening/spotlight-hero-card/SpotlightHeroCard.tsx",
+    "durationFrames": 172
+  },
+  {
+    "id": "ScStrokeSegmentBuild",
+    "category": "opening",
+    "use": "stroke segment build / Stroke Segment Build",
+    "proofFrame": 82,
+    "source": "src/shotcraft/opening/stroke-segment-build/StrokeSegmentBuild.tsx",
+    "durationFrames": 165
+  },
+  {
+    "id": "ScTextAsMask",
+    "category": "opening",
+    "use": "text as mask / Text As Mask",
+    "proofFrame": 82,
+    "source": "src/shotcraft/opening/text-as-mask/TextAsMask.tsx",
+    "durationFrames": 165
+  },
+  {
+    "id": "ScBasic3DScene",
+    "category": "camera",
+    "use": "basic 3d scene / Basic3DScene",
+    "proofFrame": 112,
+    "source": "src/shotcraft/camera/basic-3d-scene/Basic3DScene.tsx",
+    "durationFrames": 225
+  },
+  {
+    "id": "ScCrashImpactReal",
+    "category": "camera",
+    "use": "crash zoom punch / Crash Impact Real",
+    "proofFrame": 63,
+    "source": "src/shotcraft/camera/crash-zoom-punch/CrashImpactReal.tsx",
+    "durationFrames": 126
+  },
+  {
+    "id": "ScCrashZoomReal",
+    "category": "camera",
+    "use": "crash zoom punch / Crash Zoom Real",
+    "proofFrame": 66,
+    "source": "src/shotcraft/camera/crash-zoom-punch/CrashZoomReal.tsx",
+    "durationFrames": 132
+  },
+  {
+    "id": "ScCursorFlyover",
+    "category": "camera",
+    "use": "cursor flyover / Cursor Flyover",
+    "proofFrame": 120,
+    "source": "src/shotcraft/camera/cursor-flyover/CursorFlyover.tsx",
+    "durationFrames": 240
+  },
+  {
+    "id": "ScMultiplaneReal",
+    "category": "camera",
+    "use": "depth layer moves / Multiplane Real",
+    "proofFrame": 82,
+    "source": "src/shotcraft/camera/depth-layer-moves/MultiplaneReal.tsx",
+    "durationFrames": 165
+  },
+  {
+    "id": "ScGrazeFaceTour",
+    "category": "camera",
+    "use": "graze face tour / Graze Face Tour",
+    "proofFrame": 75,
+    "source": "src/shotcraft/camera/graze-face-tour/GrazeFaceTour.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScOverheadTabletopDrop",
+    "category": "camera",
+    "use": "overhead camera moves / Overhead Tabletop Drop",
+    "proofFrame": 70,
+    "source": "src/shotcraft/camera/overhead-camera-moves/OverheadTabletopDrop.tsx",
+    "durationFrames": 140
+  },
+  {
+    "id": "ScTiltReveal",
+    "category": "camera",
+    "use": "overhead camera moves / Tilt Reveal",
+    "proofFrame": 60,
+    "source": "src/shotcraft/camera/overhead-camera-moves/TiltReveal.tsx",
+    "durationFrames": 120
+  },
+  {
+    "id": "ScDroneDiveLanding",
+    "category": "camera",
+    "use": "space camera moves / Drone Dive Landing",
+    "proofFrame": 52,
+    "source": "src/shotcraft/camera/space-camera-moves/DroneDiveLanding.tsx",
+    "durationFrames": 105
+  },
+  {
+    "id": "ScExplodedView",
+    "category": "camera",
+    "use": "space camera moves / Exploded View",
+    "proofFrame": 85,
+    "source": "src/shotcraft/camera/space-camera-moves/ExplodedView.tsx",
+    "durationFrames": 170
+  },
+  {
+    "id": "ScSteepTiltGlide",
+    "category": "camera",
+    "use": "steep tilt glide / Steep Tilt Glide",
+    "proofFrame": 60,
+    "source": "src/shotcraft/camera/steep-tilt-glide/SteepTiltGlide.tsx",
+    "durationFrames": 120
+  },
+  {
+    "id": "ScBulletTimeFreezeOrbit",
+    "category": "camera",
+    "use": "tension camera moves / Bullet Time Freeze Orbit",
+    "proofFrame": 85,
+    "source": "src/shotcraft/camera/tension-camera-moves/BulletTimeFreezeOrbit.tsx",
+    "durationFrames": 170
+  },
+  {
+    "id": "ScPullBackIsolation",
+    "category": "camera",
+    "use": "tension camera moves / Pull Back Isolation",
+    "proofFrame": 75,
+    "source": "src/shotcraft/camera/tension-camera-moves/PullBackIsolation.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScTerminal3D",
+    "category": "camera",
+    "use": "terminal 3d / Terminal3D",
+    "proofFrame": 123,
+    "source": "src/shotcraft/camera/terminal-3d/Terminal3D.tsx",
+    "durationFrames": 246
+  },
+  {
+    "id": "ScBottomPushStackWipe",
+    "category": "transition",
+    "use": "bottom push stack wipe / Bottom Push Stack Wipe",
+    "proofFrame": 85,
+    "source": "src/shotcraft/transition/bottom-push-stack-wipe/BottomPushStackWipe.tsx",
+    "durationFrames": 170
+  },
+  {
+    "id": "ScCardFlipReveal",
+    "category": "transition",
+    "use": "card flip reveal / Card Flip Reveal",
+    "proofFrame": 75,
+    "source": "src/shotcraft/transition/card-flip-reveal/CardFlipReveal.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScCardFlockTumble",
+    "category": "transition",
+    "use": "card flock tumble / Card Flock Tumble",
+    "proofFrame": 67,
+    "source": "src/shotcraft/transition/card-flock-tumble/CardFlockTumble.tsx",
+    "durationFrames": 135
+  },
+  {
+    "id": "ScCircleMatchIris",
+    "category": "transition",
+    "use": "circle match iris / Circle Match Iris",
+    "proofFrame": 82,
+    "source": "src/shotcraft/transition/circle-match-iris/CircleMatchIris.tsx",
+    "durationFrames": 165
+  },
+  {
+    "id": "ScGradientTransition",
+    "category": "transition",
+    "use": "gradient transition / Gradient Transition",
+    "proofFrame": 100,
+    "source": "src/shotcraft/transition/gradient-transition/GradientTransition.tsx",
+    "durationFrames": 200
+  },
+  {
+    "id": "ScLineCarryTransition",
+    "category": "transition",
+    "use": "line carry transition / Line Carry Transition",
+    "proofFrame": 95,
+    "source": "src/shotcraft/transition/line-carry-transition/LineCarryTransition.tsx",
+    "durationFrames": 190
+  },
+  {
+    "id": "ScMosaicReframe",
+    "category": "transition",
+    "use": "mosaic reframe / Mosaic Reframe",
+    "proofFrame": 107,
+    "source": "src/shotcraft/transition/mosaic-reframe/MosaicReframe.tsx",
+    "durationFrames": 214
+  },
+  {
+    "id": "ScBarnDoorSplit",
+    "category": "transition",
+    "use": "page turn transitions / Barn Door Split",
+    "proofFrame": 75,
+    "source": "src/shotcraft/transition/page-turn-transitions/BarnDoorSplit.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScInkBleedReveal",
+    "category": "transition",
+    "use": "print texture transitions / Ink Bleed Reveal",
+    "proofFrame": 65,
+    "source": "src/shotcraft/transition/print-texture-transitions/InkBleedReveal.tsx",
+    "durationFrames": 130
+  },
+  {
+    "id": "ScPortalWipeV2",
+    "category": "transition",
+    "use": "shot transitions / Portal Wipe V2",
+    "proofFrame": 70,
+    "source": "src/shotcraft/transition/shot-transitions/PortalWipeV2.tsx",
+    "durationFrames": 140
+  },
+  {
+    "id": "ScWhipBrakeReal",
+    "category": "transition",
+    "use": "shot transitions / Whip Brake Real",
+    "proofFrame": 65,
+    "source": "src/shotcraft/transition/shot-transitions/WhipBrakeReal.tsx",
+    "durationFrames": 130
+  },
+  {
+    "id": "ScGlitchDisplace",
+    "category": "transition",
+    "use": "tear streak transitions / Glitch Displace",
+    "proofFrame": 67,
+    "source": "src/shotcraft/transition/tear-streak-transitions/GlitchDisplace.tsx",
+    "durationFrames": 135
+  },
+  {
+    "id": "ScInvisibleCut",
+    "category": "transition",
+    "use": "transition hidden cut / Invisible Cut",
+    "proofFrame": 55,
+    "source": "src/shotcraft/transition/transition-hidden-cut/InvisibleCut.tsx",
+    "durationFrames": 110
+  },
+  {
+    "id": "ScLightLeakBurn",
+    "category": "transition",
+    "use": "transition hidden cut / Light Leak Burn",
+    "proofFrame": 65,
+    "source": "src/shotcraft/transition/transition-hidden-cut/LightLeakBurn.tsx",
+    "durationFrames": 130
+  },
+  {
+    "id": "ScVersusSlam",
+    "category": "transition",
+    "use": "transition hidden cut / Versus Slam",
+    "proofFrame": 52,
+    "source": "src/shotcraft/transition/transition-hidden-cut/VersusSlam.tsx",
+    "durationFrames": 105
+  },
+  {
+    "id": "ScLetterformZoom",
+    "category": "transition",
+    "use": "transition travel / Letterform Zoom",
+    "proofFrame": 75,
+    "source": "src/shotcraft/transition/transition-travel/LetterformZoom.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScWhiteFlashLogoSimplifyCut",
+    "category": "transition",
+    "use": "white flash logo simplify cut / White Flash Logo Simplify Cut",
+    "proofFrame": 60,
+    "source": "src/shotcraft/transition/white-flash-logo-simplify-cut/WhiteFlashLogoSimplifyCut.tsx",
+    "durationFrames": 120
+  },
+  {
+    "id": "ScBlindsSlice",
+    "category": "transition",
+    "use": "wipe transitions / Blinds Slice",
+    "proofFrame": 66,
+    "source": "src/shotcraft/transition/wipe-transitions/BlindsSlice.tsx",
+    "durationFrames": 132
+  },
+  {
+    "id": "ScBlurSlide",
+    "category": "typography",
+    "use": "blur slide / Blur Slide",
+    "proofFrame": 60,
+    "source": "src/shotcraft/typography/blur-slide/BlurSlide.tsx",
+    "durationFrames": 120
+  },
+  {
+    "id": "ScBraceExpand",
+    "category": "typography",
+    "use": "brace expand / Brace Expand",
+    "proofFrame": 60,
+    "source": "src/shotcraft/typography/brace-expand/BraceExpand.tsx",
+    "durationFrames": 120
+  },
+  {
+    "id": "ScBrandInkOpen",
+    "category": "typography",
+    "use": "brand ink open / Brand Ink Open",
+    "proofFrame": 52,
+    "source": "src/shotcraft/typography/brand-ink-open/BrandInkOpen.tsx",
+    "durationFrames": 104
+  },
+  {
+    "id": "ScCountdownArcScatter",
+    "category": "typography",
+    "use": "countdown arc scatter / Countdown Arc Scatter",
+    "proofFrame": 50,
+    "source": "src/shotcraft/typography/countdown-arc-scatter/CountdownArcScatter.tsx",
+    "durationFrames": 100
+  },
+  {
+    "id": "ScFlyingWords",
+    "category": "typography",
+    "use": "flying words / Flying Words",
+    "proofFrame": 90,
+    "source": "src/shotcraft/typography/flying-words/FlyingWords.tsx",
+    "durationFrames": 180
+  },
+  {
+    "id": "ScGlitchCycle",
+    "category": "typography",
+    "use": "glitch cycle / Glitch Cycle",
+    "proofFrame": 84,
+    "source": "src/shotcraft/typography/glitch-cycle/GlitchCycle.tsx",
+    "durationFrames": 168
+  },
+  {
+    "id": "ScGradientWordSweep",
+    "category": "typography",
+    "use": "gradient word sweep / Gradient Word Sweep",
+    "proofFrame": 52,
+    "source": "src/shotcraft/typography/gradient-word-sweep/GradientWordSweep.tsx",
+    "durationFrames": 105
+  },
+  {
+    "id": "ScLeadWordZoomAssemble",
+    "category": "typography",
+    "use": "lead word zoom assemble / Lead Word Zoom Assemble",
+    "proofFrame": 42,
+    "source": "src/shotcraft/typography/lead-word-zoom-assemble/LeadWordZoomAssemble.tsx",
+    "durationFrames": 84
+  },
+  {
+    "id": "ScMarkerUnderlineTitle",
+    "category": "typography",
+    "use": "marker underline title / Marker Underline Title",
+    "proofFrame": 37,
+    "source": "src/shotcraft/typography/marker-underline-title/MarkerUnderlineTitle.tsx",
+    "durationFrames": 75
+  },
+  {
+    "id": "ScOutlineWordFill",
+    "category": "typography",
+    "use": "outline word fill / Outline Word Fill",
+    "proofFrame": 45,
+    "source": "src/shotcraft/typography/outline-word-fill/OutlineWordFill.tsx",
+    "durationFrames": 90
+  },
+  {
+    "id": "ScPaperTitleCard",
+    "category": "typography",
+    "use": "paper title card / Paper Title Card",
+    "proofFrame": 27,
+    "source": "src/shotcraft/typography/paper-title-card/PaperTitleCard.tsx",
+    "durationFrames": 55
+  },
+  {
+    "id": "ScPillChipSlotCycleHandled",
+    "category": "typography",
+    "use": "pill chip slot cycle handled / Pill Chip Slot Cycle Handled",
+    "proofFrame": 75,
+    "source": "src/shotcraft/typography/pill-chip-slot-cycle-handled/PillChipSlotCycleHandled.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScPillSlotCycle",
+    "category": "typography",
+    "use": "pill slot cycle / Pill Slot Cycle",
+    "proofFrame": 100,
+    "source": "src/shotcraft/typography/pill-slot-cycle/PillSlotCycle.tsx",
+    "durationFrames": 200
+  },
+  {
+    "id": "ScTextColumnConverge",
+    "category": "typography",
+    "use": "text column converge / Text Column Converge",
+    "proofFrame": 90,
+    "source": "src/shotcraft/typography/text-column-converge/TextColumnConverge.tsx",
+    "durationFrames": 180
+  },
+  {
+    "id": "ScTitleDemoteToLabel",
+    "category": "typography",
+    "use": "title demote to label / Title Demote To Label",
+    "proofFrame": 123,
+    "source": "src/shotcraft/typography/title-demote-to-label/TitleDemoteToLabel.tsx",
+    "durationFrames": 246
+  },
+  {
+    "id": "ScLetterformDriftAssembly",
+    "category": "typography",
+    "use": "type assembly moves / Letterform Drift Assembly",
+    "proofFrame": 75,
+    "source": "src/shotcraft/typography/type-assembly-moves/LetterformDriftAssembly.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScSplitTextStagger",
+    "category": "typography",
+    "use": "type assembly moves / Split Text Stagger",
+    "proofFrame": 65,
+    "source": "src/shotcraft/typography/type-assembly-moves/SplitTextStagger.tsx",
+    "durationFrames": 130
+  },
+  {
+    "id": "ScTextOnPath",
+    "category": "typography",
+    "use": "type assembly moves / Text On Path",
+    "proofFrame": 80,
+    "source": "src/shotcraft/typography/type-assembly-moves/TextOnPath.tsx",
+    "durationFrames": 160
+  },
+  {
+    "id": "ScLetterDropPhysics",
+    "category": "typography",
+    "use": "type entrance moves / Letter Drop Physics",
+    "proofFrame": 75,
+    "source": "src/shotcraft/typography/type-entrance-moves/LetterDropPhysics.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScFontWeightPump",
+    "category": "typography",
+    "use": "type rhythm sync / Font Weight Pump",
+    "proofFrame": 82,
+    "source": "src/shotcraft/typography/type-rhythm-sync/FontWeightPump.tsx",
+    "durationFrames": 165
+  },
+  {
+    "id": "ScKaraokeFillSync",
+    "category": "typography",
+    "use": "type rhythm sync / Karaoke Fill Sync",
+    "proofFrame": 75,
+    "source": "src/shotcraft/typography/type-rhythm-sync/KaraokeFillSync.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScTypewriterErrorRetype",
+    "category": "typography",
+    "use": "typewriter moves / Typewriter Error Retype",
+    "proofFrame": 80,
+    "source": "src/shotcraft/typography/typewriter-moves/TypewriterErrorRetype.tsx",
+    "durationFrames": 160
+  },
+  {
+    "id": "ScVerticalWordRollBlurCycle",
+    "category": "typography",
+    "use": "vertical word roll blur cycle / Vertical Word Roll Blur Cycle",
+    "proofFrame": 75,
+    "source": "src/shotcraft/typography/vertical-word-roll-blur-cycle/VerticalWordRollBlurCycle.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScWordRelayFilmstrip",
+    "category": "typography",
+    "use": "word relay filmstrip / Word Relay Filmstrip",
+    "proofFrame": 90,
+    "source": "src/shotcraft/typography/word-relay-filmstrip/WordRelayFilmstrip.tsx",
+    "durationFrames": 180
+  },
+  {
+    "id": "ScWordRelayGeometry",
+    "category": "typography",
+    "use": "word relay geometry / Word Relay Geometry",
+    "proofFrame": 90,
+    "source": "src/shotcraft/typography/word-relay-geometry/WordRelayGeometry.tsx",
+    "durationFrames": 180
+  },
+  {
+    "id": "ScAvatarBracketCarousel",
+    "category": "ui-entrance",
+    "use": "avatar bracket carousel / Avatar Bracket Carousel",
+    "proofFrame": 78,
+    "source": "src/shotcraft/ui-entrance/avatar-bracket-carousel/AvatarBracketCarousel.tsx",
+    "durationFrames": 156
+  },
+  {
+    "id": "ScBezierSourceConvergeMerge",
+    "category": "ui-entrance",
+    "use": "bezier source converge merge / Bezier Source Converge Merge",
+    "proofFrame": 84,
+    "source": "src/shotcraft/ui-entrance/bezier-source-converge-merge/BezierSourceConvergeMerge.tsx",
+    "durationFrames": 168
+  },
+  {
+    "id": "ScCardStack",
+    "category": "ui-entrance",
+    "use": "card stack / Card Stack",
+    "proofFrame": 75,
+    "source": "src/shotcraft/ui-entrance/card-stack/CardStack.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScCarousel3D",
+    "category": "ui-entrance",
+    "use": "carousel 3d / Carousel3D",
+    "proofFrame": 84,
+    "source": "src/shotcraft/ui-entrance/carousel-3d/Carousel3D.tsx",
+    "durationFrames": 168
+  },
+  {
+    "id": "ScClonerDepthEcho",
+    "category": "ui-entrance",
+    "use": "cloner depth echo / Cloner Depth Echo",
+    "proofFrame": 69,
+    "source": "src/shotcraft/ui-entrance/cloner-depth-echo/ClonerDepthEcho.tsx",
+    "durationFrames": 138
+  },
+  {
+    "id": "ScDeckDealFlyin",
+    "category": "ui-entrance",
+    "use": "deck deal flyin / Deck Deal Flyin",
+    "proofFrame": 75,
+    "source": "src/shotcraft/ui-entrance/deck-deal-flyin/DeckDealFlyin.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScDocParkLeftPillDeal",
+    "category": "ui-entrance",
+    "use": "doc park left pill deal / Doc Park Left Pill Deal",
+    "proofFrame": 87,
+    "source": "src/shotcraft/ui-entrance/doc-park-left-pill-deal/DocParkLeftPillDeal.tsx",
+    "durationFrames": 174
+  },
+  {
+    "id": "ScDocumentTypewriterReveal",
+    "category": "ui-entrance",
+    "use": "document typewriter reveal / Document Typewriter Reveal",
+    "proofFrame": 75,
+    "source": "src/shotcraft/ui-entrance/document-typewriter-reveal/DocumentTypewriterReveal.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScDrawSvgTrace",
+    "category": "ui-entrance",
+    "use": "draw svg trace / Draw Svg Trace",
+    "proofFrame": 66,
+    "source": "src/shotcraft/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx",
+    "durationFrames": 132
+  },
+  {
+    "id": "ScContactShadowLift",
+    "category": "ui-entrance",
+    "use": "element body moves / Contact Shadow Lift",
+    "proofFrame": 75,
+    "source": "src/shotcraft/ui-entrance/element-body-moves/ContactShadowLift.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScIntegrationHubMap",
+    "category": "ui-entrance",
+    "use": "integration hub map / Integration Hub Map",
+    "proofFrame": 75,
+    "source": "src/shotcraft/ui-entrance/integration-hub-map/IntegrationHubMap.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScListReveal",
+    "category": "ui-entrance",
+    "use": "list reveal / List Reveal",
+    "proofFrame": 60,
+    "source": "src/shotcraft/ui-entrance/list-reveal/ListReveal.tsx",
+    "durationFrames": 120
+  },
+  {
+    "id": "ScListStackPress",
+    "category": "ui-entrance",
+    "use": "list stack press / List Stack Press",
+    "proofFrame": 44,
+    "source": "src/shotcraft/ui-entrance/list-stack-press/ListStackPress.tsx",
+    "durationFrames": 88
+  },
+  {
+    "id": "ScNeonFrameForerun",
+    "category": "ui-entrance",
+    "use": "neon frame forerun / Neon Frame Forerun",
+    "proofFrame": 70,
+    "source": "src/shotcraft/ui-entrance/neon-frame-forerun/NeonFrameForerun.tsx",
+    "durationFrames": 140
+  },
+  {
+    "id": "ScNeonFrameForerunOrbit",
+    "category": "ui-entrance",
+    "use": "neon frame orbit drop / Neon Frame Forerun Orbit",
+    "proofFrame": 70,
+    "source": "src/shotcraft/ui-entrance/neon-frame-orbit-drop/NeonFrameForerunOrbit.tsx",
+    "durationFrames": 140
+  },
+  {
+    "id": "ScPageWaterfallWall",
+    "category": "ui-entrance",
+    "use": "page waterfall wall / Page Waterfall Wall",
+    "proofFrame": 75,
+    "source": "src/shotcraft/ui-entrance/page-waterfall-wall/PageWaterfallWall.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScProductCardProgressiveAssemble",
+    "category": "ui-entrance",
+    "use": "product card progressive assemble / Product Card Progressive Assemble",
+    "proofFrame": 86,
+    "source": "src/shotcraft/ui-entrance/product-card-progressive-assemble/ProductCardProgressiveAssemble.tsx",
+    "durationFrames": 172
+  },
+  {
+    "id": "ScRadialWave",
+    "category": "ui-entrance",
+    "use": "radial wave / Radial Wave",
+    "proofFrame": 57,
+    "source": "src/shotcraft/ui-entrance/radial-wave/RadialWave.tsx",
+    "durationFrames": 114
+  },
+  {
+    "id": "ScResearchCardStackScroll",
+    "category": "ui-entrance",
+    "use": "research card stack scroll / Research Card Stack Scroll",
+    "proofFrame": 72,
+    "source": "src/shotcraft/ui-entrance/research-card-stack-scroll/ResearchCardStackScroll.tsx",
+    "durationFrames": 144
+  },
+  {
+    "id": "ScRowEmbed",
+    "category": "ui-entrance",
+    "use": "row embed / Row Embed",
+    "proofFrame": 34,
+    "source": "src/shotcraft/ui-entrance/row-embed/RowEmbed.tsx",
+    "durationFrames": 68
+  },
+  {
+    "id": "ScValueStaggerGradient",
+    "category": "ui-entrance",
+    "use": "value stagger gradient / Value Stagger Gradient",
+    "proofFrame": 75,
+    "source": "src/shotcraft/ui-entrance/value-stagger-gradient/ValueStaggerGradient.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScBentoLightUp",
+    "category": "ui-entrance",
+    "use": "wall reveal moves / Bento Light Up",
+    "proofFrame": 75,
+    "source": "src/shotcraft/ui-entrance/wall-reveal-moves/BentoLightUp.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScWireframeDrawOn",
+    "category": "ui-entrance",
+    "use": "wall reveal moves / Wireframe Draw On",
+    "proofFrame": 75,
+    "source": "src/shotcraft/ui-entrance/wall-reveal-moves/WireframeDrawOn.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScAutolayoutGapDial",
+    "category": "interaction",
+    "use": "autolayout gap dial / Autolayout Gap Dial",
+    "proofFrame": 75,
+    "source": "src/shotcraft/interaction/autolayout-gap-dial/AutolayoutGapDial.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScDiagramCascadeBuild",
+    "category": "interaction",
+    "use": "canvas materialize moves / Diagram Cascade Build",
+    "proofFrame": 90,
+    "source": "src/shotcraft/interaction/canvas-materialize-moves/DiagramCascadeBuild.tsx",
+    "durationFrames": 180
+  },
+  {
+    "id": "ScPanelToCanvasMaterialize",
+    "category": "interaction",
+    "use": "canvas materialize moves / Panel To Canvas Materialize",
+    "proofFrame": 75,
+    "source": "src/shotcraft/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScChipGridSingleSelectBlackout",
+    "category": "interaction",
+    "use": "chip grid single select blackout / Chip Grid Single Select Blackout",
+    "proofFrame": 82,
+    "source": "src/shotcraft/interaction/chip-grid-single-select-blackout/ChipGridSingleSelectBlackout.tsx",
+    "durationFrames": 165
+  },
+  {
+    "id": "ScCursorCastEnsemble",
+    "category": "interaction",
+    "use": "collab cursor moves / Cursor Cast Ensemble",
+    "proofFrame": 78,
+    "source": "src/shotcraft/interaction/collab-cursor-moves/CursorCastEnsemble.tsx",
+    "durationFrames": 156
+  },
+  {
+    "id": "ScGlassPillDictationTyping",
+    "category": "interaction",
+    "use": "glass pill dictation typing / Glass Pill Dictation Typing",
+    "proofFrame": 50,
+    "source": "src/shotcraft/interaction/glass-pill-dictation-typing/GlassPillDictationTyping.tsx",
+    "durationFrames": 100
+  },
+  {
+    "id": "ScHashtagToPillMaterialize",
+    "category": "interaction",
+    "use": "hashtag to pill materialize / Hashtag To Pill Materialize",
+    "proofFrame": 60,
+    "source": "src/shotcraft/interaction/hashtag-to-pill-materialize/HashtagToPillMaterialize.tsx",
+    "durationFrames": 120
+  },
+  {
+    "id": "ScPickerCarouselFeatureCycle",
+    "category": "interaction",
+    "use": "picker carousel feature cycle / Picker Carousel Feature Cycle",
+    "proofFrame": 54,
+    "source": "src/shotcraft/interaction/picker-carousel-feature-cycle/PickerCarouselFeatureCycle.tsx",
+    "durationFrames": 108
+  },
+  {
+    "id": "ScSegmentedThumbHero",
+    "category": "interaction",
+    "use": "segmented thumb hero / Segmented Thumb Hero",
+    "proofFrame": 55,
+    "source": "src/shotcraft/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+    "durationFrames": 110
+  },
+  {
+    "id": "ScPaletteThemeRipple",
+    "category": "interaction",
+    "use": "theme switch moves / Palette Theme Ripple",
+    "proofFrame": 78,
+    "source": "src/shotcraft/interaction/theme-switch-moves/PaletteThemeRipple.tsx",
+    "durationFrames": 156
+  },
+  {
+    "id": "ScThemeSweepToggle",
+    "category": "interaction",
+    "use": "theme switch moves / Theme Sweep Toggle",
+    "proofFrame": 70,
+    "source": "src/shotcraft/interaction/theme-switch-moves/ThemeSweepToggle.tsx",
+    "durationFrames": 140
+  },
+  {
+    "id": "ScTypeAndFilter",
+    "category": "interaction",
+    "use": "type and filter / Type And Filter",
+    "proofFrame": 36,
+    "source": "src/shotcraft/interaction/type-and-filter/TypeAndFilter.tsx",
+    "durationFrames": 73
+  },
+  {
+    "id": "ScVoiceWaveformLive",
+    "category": "interaction",
+    "use": "voice waveform live / Voice Waveform Live",
+    "proofFrame": 86,
+    "source": "src/shotcraft/interaction/voice-waveform-live/VoiceWaveformLive.tsx",
+    "durationFrames": 172
+  },
+  {
+    "id": "ScBeforeAfterSliderScrub",
+    "category": "data",
+    "use": "before after slider scrub / Before After Slider Scrub",
+    "proofFrame": 75,
+    "source": "src/shotcraft/data/before-after-slider-scrub/BeforeAfterSliderScrub.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScAxisRescaleShockV2",
+    "category": "data",
+    "use": "chart live moves / Axis Rescale Shock V2",
+    "proofFrame": 84,
+    "source": "src/shotcraft/data/chart-live-moves/AxisRescaleShockV2.tsx",
+    "durationFrames": 168
+  },
+  {
+    "id": "ScOscilloscopeStreamV2",
+    "category": "data",
+    "use": "chart live moves / Oscilloscope Stream V2",
+    "proofFrame": 82,
+    "source": "src/shotcraft/data/chart-live-moves/OscilloscopeStreamV2.tsx",
+    "durationFrames": 165
+  },
+  {
+    "id": "ScUnitDotSwarmRegroupV2",
+    "category": "data",
+    "use": "chart live moves / Unit Dot Swarm Regroup V2",
+    "proofFrame": 96,
+    "source": "src/shotcraft/data/chart-live-moves/UnitDotSwarmRegroupV2.tsx",
+    "durationFrames": 192
+  },
+  {
+    "id": "ScNeedleSweepSelftest",
+    "category": "data",
+    "use": "gauge readout moves / Needle Sweep Selftest",
+    "proofFrame": 70,
+    "source": "src/shotcraft/data/gauge-readout-moves/NeedleSweepSelftest.tsx",
+    "durationFrames": 140
+  },
+  {
+    "id": "ScTapeScrollFixedPointer",
+    "category": "data",
+    "use": "gauge readout moves / Tape Scroll Fixed Pointer",
+    "proofFrame": 75,
+    "source": "src/shotcraft/data/gauge-readout-moves/TapeScrollFixedPointer.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScBrakeReticleLock",
+    "category": "data",
+    "use": "scroll brake moves / Brake Reticle Lock",
+    "proofFrame": 75,
+    "source": "src/shotcraft/data/scroll-brake-moves/BrakeReticleLock.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScChangelogScrollBrake",
+    "category": "data",
+    "use": "scroll brake moves / Changelog Scroll Brake",
+    "proofFrame": 75,
+    "source": "src/shotcraft/data/scroll-brake-moves/ChangelogScrollBrake.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScTimelineTravel",
+    "category": "data",
+    "use": "timeline travel / Timeline Travel",
+    "proofFrame": 80,
+    "source": "src/shotcraft/data/timeline-travel/TimelineTravel.tsx",
+    "durationFrames": 160
+  },
+  {
+    "id": "ScAssembleThenTypeFlyin",
+    "category": "effects",
+    "use": "assemble then type flyin / Assemble Then Type Flyin",
+    "proofFrame": 84,
+    "source": "src/shotcraft/effects/assemble-then-type-flyin/AssembleThenTypeFlyin.tsx",
+    "durationFrames": 168
+  },
+  {
+    "id": "ScAuroraBloomBgFlip",
+    "category": "effects",
+    "use": "aurora bloom bg flip / Aurora Bloom Bg Flip",
+    "proofFrame": 78,
+    "source": "src/shotcraft/effects/aurora-bloom-bg-flip/AuroraBloomBgFlip.tsx",
+    "durationFrames": 156
+  },
+  {
+    "id": "ScBrandFrameSnap",
+    "category": "effects",
+    "use": "brand frame snap / Brand Frame Snap",
+    "proofFrame": 70,
+    "source": "src/shotcraft/effects/brand-frame-snap/BrandFrameSnap.tsx",
+    "durationFrames": 140
+  },
+  {
+    "id": "ScReticleLockOn",
+    "category": "effects",
+    "use": "fui hud moves / Reticle Lock On",
+    "proofFrame": 45,
+    "source": "src/shotcraft/effects/fui-hud-moves/ReticleLockOn.tsx",
+    "durationFrames": 90
+  },
+  {
+    "id": "ScFlylineArc",
+    "category": "effects",
+    "use": "glow flyline moves / Flyline Arc",
+    "proofFrame": 70,
+    "source": "src/shotcraft/effects/glow-flyline-moves/FlylineArc.tsx",
+    "durationFrames": 140
+  },
+  {
+    "id": "ScGlowOrbAmbient",
+    "category": "effects",
+    "use": "glow flyline moves / Glow Orb Ambient",
+    "proofFrame": 85,
+    "source": "src/shotcraft/effects/glow-flyline-moves/GlowOrbAmbient.tsx",
+    "durationFrames": 170
+  },
+  {
+    "id": "ScOrbFlylineRelay",
+    "category": "effects",
+    "use": "glow flyline moves / Orb Flyline Relay",
+    "proofFrame": 82,
+    "source": "src/shotcraft/effects/glow-flyline-moves/OrbFlylineRelay.tsx",
+    "durationFrames": 165
+  },
+  {
+    "id": "ScAttentionBounce",
+    "category": "effects",
+    "use": "icon performance moves / Attention Bounce",
+    "proofFrame": 78,
+    "source": "src/shotcraft/effects/icon-performance-moves/AttentionBounce.tsx",
+    "durationFrames": 156
+  },
+  {
+    "id": "ScAnimeImpact",
+    "category": "effects",
+    "use": "impact feedback / Anime Impact",
+    "proofFrame": 60,
+    "source": "src/shotcraft/effects/impact-feedback/AnimeImpact.tsx",
+    "durationFrames": 120
+  },
+  {
+    "id": "ScHitCounter",
+    "category": "effects",
+    "use": "impact feedback / Hit Counter",
+    "proofFrame": 88,
+    "source": "src/shotcraft/effects/impact-feedback/HitCounter.tsx",
+    "durationFrames": 176
+  },
+  {
+    "id": "ScSheenSweepRetry",
+    "category": "effects",
+    "use": "light play moves / Sheen Sweep Retry",
+    "proofFrame": 75,
+    "source": "src/shotcraft/effects/light-play-moves/SheenSweepRetry.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScSpotlightSweepReveal",
+    "category": "effects",
+    "use": "light play moves / Spotlight Sweep Reveal",
+    "proofFrame": 85,
+    "source": "src/shotcraft/effects/light-play-moves/SpotlightSweepReveal.tsx",
+    "durationFrames": 170
+  },
+  {
+    "id": "ScRadialRipplePhoneChips",
+    "category": "effects",
+    "use": "radial ripple phone chips / Radial Ripple Phone Chips",
+    "proofFrame": 84,
+    "source": "src/shotcraft/effects/radial-ripple-phone-chips/RadialRipplePhoneChips.tsx",
+    "durationFrames": 168
+  },
+  {
+    "id": "ScRisoMisregistrationHit",
+    "category": "effects",
+    "use": "riso print hits / Riso Misregistration Hit",
+    "proofFrame": 60,
+    "source": "src/shotcraft/effects/riso-print-hits/RisoMisregistrationHit.tsx",
+    "durationFrames": 120
+  },
+  {
+    "id": "ScScanBracketSweep",
+    "category": "effects",
+    "use": "scan bracket sweep / Scan Bracket Sweep",
+    "proofFrame": 75,
+    "source": "src/shotcraft/effects/scan-bracket-sweep/ScanBracketSweep.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScScanlineAnnotateFocus",
+    "category": "effects",
+    "use": "scanline annotate focus / Scanline Annotate Focus",
+    "proofFrame": 75,
+    "source": "src/shotcraft/effects/scanline-annotate-focus/ScanlineAnnotateFocus.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScScanlineAssembleFlyin",
+    "category": "effects",
+    "use": "scanline assemble flyin / Scanline Assemble Flyin",
+    "proofFrame": 78,
+    "source": "src/shotcraft/effects/scanline-assemble-flyin/ScanlineAssembleFlyin.tsx",
+    "durationFrames": 156
+  },
+  {
+    "id": "ScImpactBurstKit",
+    "category": "effects",
+    "use": "slam entrance moves / Impact Burst Kit",
+    "proofFrame": 70,
+    "source": "src/shotcraft/effects/slam-entrance-moves/ImpactBurstKit.tsx",
+    "durationFrames": 140
+  },
+  {
+    "id": "ScKanadaPerspectiveSnap",
+    "category": "effects",
+    "use": "slam entrance moves / Kanada Perspective Snap",
+    "proofFrame": 60,
+    "source": "src/shotcraft/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+    "durationFrames": 120
+  },
+  {
+    "id": "ScScoreSlam",
+    "category": "effects",
+    "use": "slam entrance moves / Score Slam",
+    "proofFrame": 67,
+    "source": "src/shotcraft/effects/slam-entrance-moves/ScoreSlam.tsx",
+    "durationFrames": 135
+  },
+  {
+    "id": "ScCornerSpotlightReveal",
+    "category": "effects",
+    "use": "spotlight sweep moves / Corner Spotlight Reveal",
+    "proofFrame": 65,
+    "source": "src/shotcraft/effects/spotlight-sweep-moves/CornerSpotlightReveal.tsx",
+    "durationFrames": 130
+  },
+  {
+    "id": "ScGlowWakeSleepPanel",
+    "category": "effects",
+    "use": "spotlight sweep moves / Glow Wake Sleep Panel",
+    "proofFrame": 70,
+    "source": "src/shotcraft/effects/spotlight-sweep-moves/GlowWakeSleepPanel.tsx",
+    "durationFrames": 140
+  },
+  {
+    "id": "ScSlideSpotlightPan",
+    "category": "effects",
+    "use": "spotlight sweep moves / Slide Spotlight Pan",
+    "proofFrame": 66,
+    "source": "src/shotcraft/effects/spotlight-sweep-moves/SlideSpotlightPan.tsx",
+    "durationFrames": 132
+  },
+  {
+    "id": "ScPaparazziFlash",
+    "category": "rhythm",
+    "use": "beat cut moves / Paparazzi Flash",
+    "proofFrame": 70,
+    "source": "src/shotcraft/rhythm/beat-cut-moves/PaparazziFlash.tsx",
+    "durationFrames": 140
+  },
+  {
+    "id": "ScBeatStepListThemeCycle",
+    "category": "rhythm",
+    "use": "beat step list theme cycle / Beat Step List Theme Cycle",
+    "proofFrame": 70,
+    "source": "src/shotcraft/rhythm/beat-step-list-theme-cycle/BeatStepListThemeCycle.tsx",
+    "durationFrames": 140
+  },
+  {
+    "id": "ScComicPanelSplit",
+    "category": "rhythm",
+    "use": "panel grid moves / Comic Panel Split",
+    "proofFrame": 78,
+    "source": "src/shotcraft/rhythm/panel-grid-moves/ComicPanelSplit.tsx",
+    "durationFrames": 156
+  },
+  {
+    "id": "ScQuadSplitParallelScenes",
+    "category": "rhythm",
+    "use": "quad split parallel scenes / Quad Split Parallel Scenes",
+    "proofFrame": 45,
+    "source": "src/shotcraft/rhythm/quad-split-parallel-scenes/QuadSplitParallelScenes.tsx",
+    "durationFrames": 90
+  },
+  {
+    "id": "ScJumpCutPunchIn",
+    "category": "rhythm",
+    "use": "rhythm interrupt moves / Jump Cut Punch In",
+    "proofFrame": 67,
+    "source": "src/shotcraft/rhythm/rhythm-interrupt-moves/JumpCutPunchIn.tsx",
+    "durationFrames": 135
+  },
+  {
+    "id": "ScSakugaTimingShift",
+    "category": "rhythm",
+    "use": "sakuga timing shift / Sakuga Timing Shift",
+    "proofFrame": 75,
+    "source": "src/shotcraft/rhythm/sakuga-timing-shift/SakugaTimingShift.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScFreezeAnnotateReal",
+    "category": "rhythm",
+    "use": "speed ramp freeze / Freeze Annotate Real",
+    "proofFrame": 79,
+    "source": "src/shotcraft/rhythm/speed-ramp-freeze/FreezeAnnotateReal.tsx",
+    "durationFrames": 158
+  },
+  {
+    "id": "ScTrailerBumper",
+    "category": "rhythm",
+    "use": "trailer grammar moves / Trailer Bumper",
+    "proofFrame": 70,
+    "source": "src/shotcraft/rhythm/trailer-grammar-moves/TrailerBumper.tsx",
+    "durationFrames": 140
+  },
+  {
+    "id": "ScGrainDissolve",
+    "category": "outro",
+    "use": "grain dissolve / Grain Dissolve",
+    "proofFrame": 30,
+    "source": "src/shotcraft/outro/grain-dissolve/GrainDissolve.tsx",
+    "durationFrames": 60
+  },
+  {
+    "id": "ScLogoShrinkWordmarkLockup",
+    "category": "outro",
+    "use": "logo shrink wordmark lockup / Logo Shrink Wordmark Lockup",
+    "proofFrame": 66,
+    "source": "src/shotcraft/outro/logo-shrink-wordmark-lockup/LogoShrinkWordmarkLockup.tsx",
+    "durationFrames": 132
+  },
+  {
+    "id": "ScNeonTripleMarquee",
+    "category": "outro",
+    "use": "neon triple marquee / Neon Triple Marquee",
+    "proofFrame": 75,
+    "source": "src/shotcraft/outro/neon-triple-marquee/NeonTripleMarquee.tsx",
+    "durationFrames": 150
+  },
+  {
+    "id": "ScOutroGroupPhotoLaunch",
+    "category": "outro",
+    "use": "outro group photo launch / Outro Group Photo Launch",
+    "proofFrame": 72,
+    "source": "src/shotcraft/outro/outro-group-photo-launch/OutroGroupPhotoLaunch.tsx",
+    "durationFrames": 145
+  },
+  {
+    "id": "ScUiStripAwayOutro",
+    "category": "outro",
+    "use": "ui strip away outro / Ui Strip Away Outro",
+    "proofFrame": 72,
+    "source": "src/shotcraft/outro/ui-strip-away-outro/UiStripAwayOutro.tsx",
+    "durationFrames": 144
+  },
+  {
+    "id": "ScIconFlipBloomLogo",
+    "category": "outro",
+    "use": "ui to brand morph / Icon Flip Bloom Logo",
+    "proofFrame": 65,
+    "source": "src/shotcraft/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+    "durationFrames": 130
+  },
+  {
+    "id": "ScInputMorphsIntoLogo",
+    "category": "outro",
+    "use": "ui to brand morph / Input Morphs Into Logo",
+    "proofFrame": 84,
+    "source": "src/shotcraft/outro/ui-to-brand-morph/InputMorphsIntoLogo.tsx",
+    "durationFrames": 168
+  }
+]

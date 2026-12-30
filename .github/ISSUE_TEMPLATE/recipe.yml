@@ -1,0 +1,16 @@
+﻿name: Motion recipe or showcase
+description: Share a visual problem, proposed shot, or finished example.
+title: "[Recipe] "
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What should the viewer understand?
+      description: Give an example input and describe the visible outcome.
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: Proof frame or public example
+      description: Describe the decisive moment or link a public preview you can share.

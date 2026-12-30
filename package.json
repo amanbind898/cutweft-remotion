@@ -5,7 +5,9 @@
   "description": "Native Remotion demos, reusable motion-design skills, and a curated video-tool guide",
   "license": "MIT",
   "type": "module",
-  "engines": {"node": ">=22.14"},
+  "engines": {
+    "node": ">=22.14"
+  },
   "scripts": {
     "workflow": "node scripts/creator-workflow.mjs",
     "test:workflow": "node --test scripts/creator-workflow.test.mjs",
@@ -23,11 +25,17 @@
     "review:handoff": "node scripts/review-showcase.mjs",
     "render:handoff": "remotion render src/index.ts StudioHandoff out/StudioHandoff.mp4",
     "render:compact": "remotion render src/index.ts CardStackToFan out/CardStackToFan-compact.mp4 --props=./presets/compact.json",
-    "proof:card": "remotion still src/index.ts CardStackToFan out/card-proof.png --frame=108 --scale=0.5"
+    "proof:card": "remotion still src/index.ts CardStackToFan out/card-proof.png --frame=108 --scale=0.5",
+    "shots": "node scripts/shots.mjs",
+    "test:shots": "node --test scripts/shots.test.mjs",
+    "proof:catalog": "node scripts/catalog-proofs.mjs"
   },
   "dependencies": {
     "@fontsource-variable/inter": "5.2.5",
+    "@remotion/bundler": "4.0.536",
     "@remotion/cli": "4.0.536",
+    "@remotion/motion-blur": "4.0.536",
+    "@remotion/renderer": "4.0.536",
     "react": "18.3.1",
     "react-dom": "18.3.1",
     "remotion": "4.0.536"
