@@ -25,6 +25,10 @@ Open **Editorial ? DeltaLedger** in Studio. Set `before` to 700 and `after` to 2
 | A measured before/after change | DeltaLedger | Two latency values in milliseconds |
 | A single job moving to a worker | ClaimTicket | Ticket label |
 
+## Assemble your own film
+
+Generate a plan, edit shot inputs, then open **PlannedFilm** in Studio. Each shot, caption and sound appears on its own timed track. [Build and render a film from JSON](docs/planned-film.md) ? [Feature comparison and remaining gaps](docs/capabilities.md)
+
 ## Give your agent a brief
 
 > Read AGENTS.md. I need to explain a latency improvement from 700 ms to 280 ms. Search the local shots, propose a script, and after approval make a short proof. Hold the final comparison long enough for someone to read both values on a phone.

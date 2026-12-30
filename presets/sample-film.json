@@ -1,0 +1,32 @@
+{
+  "fps": 30,
+  "durationFrames": 195,
+  "shots": [
+    {
+      "compositionId": "TypeRegister",
+      "label": "Title",
+      "start": 0,
+      "end": 90,
+      "props": {
+        "word": "FASTER"
+      }
+    },
+    {
+      "compositionId": "DeltaLedger",
+      "label": "Measurement",
+      "start": 90,
+      "end": 195,
+      "props": {
+        "before": 700,
+        "after": 280
+      }
+    }
+  ],
+  "captions": [
+    {
+      "text": "The same request now takes 280 ms.",
+      "start": 160,
+      "end": 195
+    }
+  ]
+}

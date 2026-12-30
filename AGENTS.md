@@ -12,3 +12,5 @@ Cutweft is the repo name. Use native Remotion compositions, tooling and renderin
 ## Find a shot from a brief
 
 Run `npm run --silent shots -- find <keyword>` to query runnable shots. For an empty result, list the catalog and check synonyms. Use `get <composition ID>` for source and proof arguments. Read the selected component and its props before editing. Include the selected ID, the proposed input and the viewer-visible result in the script or edit map. Keep the existing workflow approval checkpoints. A reference in docs/style-audit.md is a research candidate; verify a runnable ID in the local catalog before promising it in a cut.
+
+For multi-shot edits, write a new plan with the catalog CLI and use [PlannedFilm](docs/planned-film.md). Keep design decisions and the approved script with the brief. After approval, render a proof range with the same props file used for the full cut.
