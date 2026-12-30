@@ -1,10 +1,23 @@
-# Cutweft
+<div align="center">
 
-Editable motion graphics for Remotion. Pick a shot by what the viewer should understand, change its props, and inspect the result at a known frame. Codex, Claude Code and other repository agents can use the same local commands.
+<img src="docs/media/cutweft-mark.svg" width="84" height="84" alt="Cutweft woven ribbon">
 
-![Three original Cutweft studies: print registration, a latency comparison, and a job ticket moving to a worker](docs/media/editorial-studies.gif)
+<h1>Cutweft</h1>
 
-[Browse the shot catalog](docs/shots.md) ? [Watch the showcase](docs/media/showcase-preview.mp4) ? [Agent instructions](AGENTS.md) ? [Contribute or support](#contribute-or-support)
+<p>Editable motion graphics for Remotion. Pick a shot, change its inputs, and render the film from a JSON plan.</p>
+
+<p><a href="#contribute-or-support"><img alt="Support Cutweft" src="https://img.shields.io/badge/Support-Cutweft-246354?style=for-the-badge"></a></p>
+
+<p><a href="docs/shots.md"><strong>Shot catalog</strong></a> &nbsp;·&nbsp; <a href="docs/media/showcase-preview.mp4"><strong>Watch the showcase</strong></a> &nbsp;·&nbsp; <a href="AGENTS.md"><strong>Agent guide</strong></a></p>
+
+<p><a href="https://github.com/amanbind898/cutweft-remotion/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/amanbind898/cutweft-remotion?style=flat"></a>
+<a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-246354"></a>
+<a href="docs/planned-film.md"><img alt="Native Remotion workflow" src="https://img.shields.io/badge/Remotion-editable_films-375995"></a>
+<a href="AGENTS.md"><img alt="Agent instructions" src="https://img.shields.io/badge/agents-AGENTS.md-785886"></a></p>
+
+<a href="docs/shots.md"><img src="docs/media/shot-wall.jpg" width="100%" alt="Six Cutweft frames showing print registration, a card fan, a job ticket, two motion effects and a latency comparison"></a>
+
+</div>
 
 ## Try a shot
 
@@ -17,7 +30,7 @@ npm ci
 npm run dev
 ```
 
-Open **Editorial ? DeltaLedger** in Studio. Set `before` to 700 and `after` to 280 in the props panel. The bars share a scale so the improvement stays proportional.
+Open **Editorial / DeltaLedger** in Studio. Set `before` to 700 and `after` to 280 in the props panel. The bars share a scale so the improvement stays proportional.
 
 | For this shot | Open in Studio | What to edit |
 | --- | --- | --- |
@@ -25,9 +38,11 @@ Open **Editorial ? DeltaLedger** in Studio. Set `before` to 700 and `after` to 2
 | A measured before/after change | DeltaLedger | Two latency values in milliseconds |
 | A single job moving to a worker | ClaimTicket | Ticket label |
 
+![Three editable shots in motion](docs/media/editorial-studies.gif)
+
 ## Assemble your own film
 
-Generate a plan, edit shot inputs, then open **PlannedFilm** in Studio. Each shot, caption and sound appears on its own timed track. [Build and render a film from JSON](docs/planned-film.md) ? [Feature comparison and remaining gaps](docs/capabilities.md)
+Generate a plan, edit shot inputs, then open **PlannedFilm** in Studio. Each shot, caption and sound appears on its own timed track. [Build and render a film from JSON](docs/planned-film.md) · [Feature comparison and remaining gaps](docs/capabilities.md)
 
 ## Give your agent a brief
 
@@ -39,7 +54,7 @@ npm run --silent shots -- get DeltaLedger
 npm run --silent shots -- plan TypeRegister DeltaLedger ClaimTicket
 ```
 
-The first command returns matching recipes as JSON. The second returns the source file, inspection frame and native Remotion proof arguments. The third emits an edit map with frame ranges and absolute proof frames, ready for the existing edit-review tool. [Creator review workflow](docs/creator-workflow.md) ? [Style coverage and upstream research](docs/style-audit.md)
+The first command returns matching recipes as JSON. The second returns the source file, inspection frame and native Remotion proof arguments. The third emits an edit map with frame ranges and absolute proof frames, ready for the existing edit-review tool. [Creator review workflow](docs/creator-workflow.md) · [Style coverage and upstream research](docs/style-audit.md)
 
 ## Watch the cut, then change it
 
