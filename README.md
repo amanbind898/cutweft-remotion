@@ -1,6 +1,41 @@
 # Cutweft
 
-A starter kit for making motion graphics in **Remotion**: runnable examples, reusable style skills, and a guide to tools for preparing visuals, timing, and audio. Cutweft is the repository name, not a separate editor.
+Editable motion graphics for Remotion. Pick a shot by what the viewer should understand, change its props, and inspect the result at a known frame. Codex, Claude Code and other repository agents can use the same local commands.
+
+![Three original Cutweft studies: print registration, a latency comparison, and a job ticket moving to a worker](docs/media/editorial-studies.gif)
+
+[Browse the shot catalog](docs/shots.md) ? [Watch the showcase](docs/media/showcase-preview.mp4) ? [Agent instructions](AGENTS.md) ? [Contribute or support](#contribute-or-support)
+
+## Try a shot
+
+With Node 22.14+ installed, run:
+
+```sh
+git clone https://github.com/amanbind898/cutweft-remotion.git
+cd cutweft-remotion
+npm ci
+npm run dev
+```
+
+Open **Editorial ? DeltaLedger** in Studio. Set `before` to 700 and `after` to 280 in the props panel. The bars share a scale so the improvement stays proportional.
+
+| For this shot | Open in Studio | What to edit |
+| --- | --- | --- |
+| Offset ink plates settling into one word | TypeRegister | Title |
+| A measured before/after change | DeltaLedger | Two latency values in milliseconds |
+| A single job moving to a worker | ClaimTicket | Ticket label |
+
+## Give your agent a brief
+
+> Read AGENTS.md. I need to explain a latency improvement from 700 ms to 280 ms. Search the local shots, propose a script, and after approval make a short proof. Hold the final comparison long enough for someone to read both values on a phone.
+
+```sh
+npm run --silent shots -- find latency
+npm run --silent shots -- get DeltaLedger
+npm run --silent shots -- plan TypeRegister DeltaLedger ClaimTicket
+```
+
+The first command returns matching recipes as JSON. The second returns the source file, inspection frame and native Remotion proof arguments. The third emits an edit map with frame ranges and absolute proof frames, ready for the existing edit-review tool. [Creator review workflow](docs/creator-workflow.md) ? [Style coverage and upstream research](docs/style-audit.md)
 
 ## Watch the cut, then change it
 
@@ -57,6 +92,12 @@ Start with [Creator Workflow](docs/creator-workflow.md): choose a style or share
 2. Change per-layer motion and the hold interval in [the composition](src/CardStackToFan.tsx). Each card and headline is a named Remotion Sequence.
 3. Use the [card choreography skill](.agents/skills/cutweft-card-motion/SKILL.md) to plan the movement and the [frame-review skill](.agents/skills/cutweft-frame-qa/SKILL.md) to check it before exporting.
 4. Pick tool references by job from the [motion-tool guide](docs/motion-tool-guides.md). The guide includes Wyzowl SFX Kit along with tools for rhythm, math, 3D and other motion styles.
+
+## Contribute or support
+
+[Suggest a recipe](https://github.com/amanbind898/cutweft-remotion/issues/new?template=recipe.yml) with the visual problem, an example input and the frame that proves the result. To contribute an implementation, follow the [contributor guide](CONTRIBUTING.md). If you use Cutweft in a film, you can share a public example through the same form.
+
+For sponsorship inquiries, open a [maintainer inquiry](https://github.com/amanbind898/cutweft-remotion/issues/new?title=Sponsorship%20inquiry) with your organization and a public contact page. [Star Cutweft](https://github.com/amanbind898/cutweft-remotion/stargazers) to find it again.
 
 ## Licensing
 

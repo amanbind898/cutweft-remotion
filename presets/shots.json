@@ -1,0 +1,106 @@
+[
+  {
+    "id": "TypeRegister",
+    "category": "typography",
+    "use": "Align colored printing plates to reveal a title.",
+    "proofFrame": 48,
+    "source": "src/EditorialShots.tsx",
+    "durationFrames": 90
+  },
+  {
+    "id": "DeltaLedger",
+    "category": "data",
+    "use": "Compare before and after latency on a shared scale.",
+    "proofFrame": 66,
+    "source": "src/EditorialShots.tsx",
+    "durationFrames": 105
+  },
+  {
+    "id": "ClaimTicket",
+    "category": "interaction",
+    "use": "Move one job from a queue to a worker and confirm the claim.",
+    "proofFrame": 68,
+    "source": "src/EditorialShots.tsx",
+    "durationFrames": 90
+  },
+  {
+    "id": "PixelatedMatchCut",
+    "category": "transition",
+    "use": "The sun stays fixed while the image breaks into blocks.",
+    "proofFrame": 45,
+    "source": "src/EffectsGallery.tsx",
+    "durationFrames": 90
+  },
+  {
+    "id": "AdvancingMaskReveal",
+    "category": "transition",
+    "use": "A moving edge uncovers the shot underneath.",
+    "proofFrame": 45,
+    "source": "src/EffectsGallery.tsx",
+    "durationFrames": 90
+  },
+  {
+    "id": "SplitOpen",
+    "category": "transition",
+    "use": "Both halves pull away from the same seam.",
+    "proofFrame": 45,
+    "source": "src/EffectsGallery.tsx",
+    "durationFrames": 90
+  },
+  {
+    "id": "StaggeredBands",
+    "category": "transition",
+    "use": "Alternating strips slide in, then lock into one image.",
+    "proofFrame": 45,
+    "source": "src/EffectsGallery.tsx",
+    "durationFrames": 90
+  },
+  {
+    "id": "InkMorph",
+    "category": "transition",
+    "use": "An irregular ink contour grows into a full-frame reveal.",
+    "proofFrame": 45,
+    "source": "src/EffectsGallery.tsx",
+    "durationFrames": 90
+  },
+  {
+    "id": "FocusShift",
+    "category": "camera",
+    "use": "Focus moves from the brass arch to the ceramic disk.",
+    "proofFrame": 45,
+    "source": "src/EffectsGallery.tsx",
+    "durationFrames": 90
+  },
+  {
+    "id": "PassingImages",
+    "category": "camera",
+    "use": "Three prints cross the frame at different depths.",
+    "proofFrame": 45,
+    "source": "src/EffectsGallery.tsx",
+    "durationFrames": 90
+  },
+  {
+    "id": "ContactLighting",
+    "category": "light",
+    "use": "Light blooms where the puck touches the surface.",
+    "proofFrame": 45,
+    "source": "src/EffectsGallery.tsx",
+    "durationFrames": 90
+  },
+  {
+    "id": "CardStackToFan",
+    "category": "ui",
+    "use": "Open a stack into a readable selection of cards.",
+    "proofFrame": 108,
+    "source": "src/CardStackToFan.tsx",
+    "durationFrames": 240
+  },
+  {
+    "id": "CardStackToFanCompact",
+    "category": "ui",
+    "use": "Present the same fan with compact spacing.",
+    "proofFrame": 108,
+    "source": "src/CardStackToFan.tsx",
+    "durationFrames": 240
+  }
+]
