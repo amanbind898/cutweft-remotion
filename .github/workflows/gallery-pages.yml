@@ -9,6 +9,10 @@ on:
       - 'gallery/**'
       - 'scripts/render-previews.mjs'
       - 'scripts/preview-model.mjs'
+      - 'scripts/preview-fingerprints.mjs'
+      - 'scripts/preview-restore.mjs'
+      - 'tsconfig.json'
+      - 'remotion.config.*'
       - 'scripts/gallery.mjs'
       - 'package*.json'
       - '.github/workflows/gallery-pages.yml'
@@ -40,7 +44,22 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
+      - name: Restore verified preview cache
+        uses: actions/cache@v4
+        with:
+          path: out/gallery-previews
+          key: cutweft-preview-v3-${{ runner.os }}-${{ matrix.shard }}-${{ hashFiles('src/**', 'public/**', 'presets/**', 'package*.json', 'tsconfig.json', 'remotion.config.*', 'scripts/render-previews.mjs', 'scripts/preview-model.mjs', 'scripts/preview-fingerprints.mjs') }}
+          restore-keys: |
+            cutweft-preview-v3-${{ runner.os }}-${{ matrix.shard }}-
+      - name: Provision FFmpeg and FFprobe
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          ffmpeg -version
+          ffprobe -version
       - name: Render and verify muted H.264
+        env:
+          CUTWEFT_PUBLISHED_PREVIEWS: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
         run: npm run render:previews -- --shard ${{ matrix.shard }}/8
       - uses: actions/upload-artifact@v4
         with:

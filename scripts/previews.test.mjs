@@ -40,3 +40,73 @@ test('static packaging fails on missing or tampered videos and permits optional 
     await assert.rejects(readPreviewRecords([r],dir,true),new RegExp('Stale/corrupt'));
   }finally{await rm(dir,{recursive:true,force:true});}
 });
+
+test('shard assignment stays stable when catalog entries are reordered or inserted',()=>{
+  const before=Object.fromEntries(Array.from({length:8},(_,i)=>selectPreviewRows(rows,['--shard',`${i+1}/8`]).map(r=>[r.id,i])).flat());
+  const inserted={...rows[0],id:'AdditionalMotion'};
+  const after=Object.fromEntries(Array.from({length:8},(_,i)=>selectPreviewRows([inserted,...rows.slice().reverse()],['--shard',`${i+1}/8`]).map(r=>[r.id,i])).flat());
+  for(const r of rows)assert.equal(after[r.id],before[r.id]);
+});
+
+test('preview fingerprints invalidate one source or dependent shared asset, not gallery-only edits',async()=>{
+  const {previewFingerprints}=await import('./preview-fingerprints.mjs');
+  const {mkdir}=await import('node:fs/promises');
+  const dir=await mkdtemp(join(tmpdir(),'cutweft-fingerprint-test-'));
+  try{
+    const add=async(name,value)=>{await mkdir(join(dir,name,'..'),{recursive:true});await writeFile(join(dir,name),value);};
+    for(const name of ['package.json','package-lock.json','tsconfig.json'])await add(name,'{}');
+    for(const name of ['src/index.ts','src/Root.tsx','src/shotcraft/index.ts','scripts/render-previews.mjs','scripts/preview-model.mjs','scripts/preview-fingerprints.mjs'])await add(name,'export {};');
+    await add('src/shared.ts','export const x=1;');
+    await add('src/a.ts','import {x} from "./shared"; export const a=x;');
+    await add('src/b.ts','export const b=1;');
+    await add('public/texture.png','placeholder');
+    await add('presets/shots.json','[]');
+    await add('gallery/index.html','old');
+    const catalog=[{id:'A',durationFrames:30,source:'src/a.ts'},{id:'B',durationFrames:45,source:'src/b.ts'}];
+    const first=await previewFingerprints(dir,catalog);
+    await add('gallery/index.html','new');
+    assert.deepEqual(await previewFingerprints(dir,catalog),first);
+    await add('src/a.ts','import {x} from "./shared"; export const a=x+2;');
+    const second=await previewFingerprints(dir,catalog);
+    assert.notEqual(second.A,first.A); assert.equal(second.B,first.B);
+    await add('src/shared.ts','export const x=2;');
+    const third=await previewFingerprints(dir,catalog);
+    assert.notEqual(third.A,second.A); assert.equal(third.B,second.B);
+    await add('public/texture.png','changed');
+    const fourth=await previewFingerprints(dir,catalog);
+    assert.notEqual(fourth.A,third.A);assert.notEqual(fourth.B,third.B);
+  }finally{await rm(dir,{recursive:true,force:true});}
+});
+
+test('stale source fingerprints cannot pass a complete showcase build',async()=>{
+  const dir=await mkdtemp(join(tmpdir(),'cutweft-fingerprint-record-'));
+  try{
+    const r=rows[0],payload=Buffer.from('sample');
+    const record={id:r.id,codec:'h264',pixelFormat:'yuv420p',width:960,height:540,frameRate:'30/1',frames:r.durationFrames,bytes:payload.length,sha256:createHash('sha256').update(payload).digest('hex'),fingerprint:'old'};
+    await writeFile(join(dir,r.id+'.mp4'),payload);
+    await writeFile(join(dir,r.id+'.json'),JSON.stringify(record));
+    assert.deepEqual(await readPreviewRecords([r],dir,false,{[r.id]:'new'}),{});
+    await assert.rejects(readPreviewRecords([r],dir,true,{[r.id]:'new'}),/Preview source changed/);
+    assert.ok((await readPreviewRecords([r],dir,true,{[r.id]:'old'}))[r.id]);
+  }finally{await rm(dir,{recursive:true,force:true});}
+});
+
+test('published-cache fallback accepts only matching fingerprint and verified bytes from its own gallery',async()=>{
+  const {publishedPreviewManifest,publishedPreviewCandidate}=await import('./preview-restore.mjs');
+  const r=rows[0],payload=Buffer.from('fixture media bytes'),base='https://example.test/cutweft/';
+  const record={id:r.id,url:'https://unrelated.test/ignore.mp4',frames:r.durationFrames,bytes:payload.length,
+    sha256:createHash('sha256').update(payload).digest('hex'),fingerprint:'current'};
+  const requests=[];
+  const fetcher=async url=>{
+    requests.push(String(url));
+    if(String(url).endsWith('preview-manifest.json'))return new Response(JSON.stringify({[r.id]:record}));
+    return new Response(payload);
+  };
+  const manifest=await publishedPreviewManifest(base,fetcher);
+  assert.equal(await publishedPreviewCandidate(base,r,'different',manifest,fetcher),null);
+  assert.equal(requests.length,1);
+  assert.deepEqual(await publishedPreviewCandidate(base,r,'current',manifest,fetcher),payload);
+  assert.equal(requests[1],base+'media/'+r.id+'.mp4');
+  await assert.rejects(publishedPreviewCandidate(base,r,'current',manifest,async()=>new Response('wrong')),/checksum mismatch/);
+  await assert.rejects(publishedPreviewManifest('http://example.test/',fetcher),/HTTPS/);
+});

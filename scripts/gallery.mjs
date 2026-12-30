@@ -6,6 +6,7 @@ import {createServer} from 'node:http';
 import {resolve, relative, extname, sep} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {readPreviewRecords,maxGalleryBytes} from './preview-model.mjs';
+import {previewFingerprints} from './preview-fingerprints.mjs';
 const root=resolve(fileURLToPath(new URL('..',import.meta.url)));
 const out=resolve(root,'out/gallery');
 await mkdir(out,{recursive:true});
@@ -19,7 +20,8 @@ await copyFile(resolve(root,'docs/media/cutweft-mark.svg'),resolve(out,'cutweft-
 const rows=JSON.parse(await readFile(resolve(root,'presets/shots.json'),'utf8'));
 for(const row of rows) await stat(resolve(out,'posters',row.id+'.jpg'));
 const mediaDir=resolve(root,'out/gallery-previews');
-const records=await readPreviewRecords(rows,mediaDir,process.argv.includes('--require-previews'));
+const fingerprints=await previewFingerprints(root,rows);
+const records=await readPreviewRecords(rows,mediaDir,process.argv.includes('--require-previews'),fingerprints);
 await mkdir(resolve(out,'media'),{recursive:true});
 for(const id of Object.keys(records)) await copyFile(resolve(mediaDir,id+'.mp4'),resolve(out,'media',id+'.mp4'));
 await writeFile(resolve(out,'preview-manifest.json'),JSON.stringify(records)+'\n');
